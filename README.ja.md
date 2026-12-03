@@ -1,10 +1,14 @@
-# cb-cjk-template
+# CB-multilingual
 
 [English README (README.md)](README.md)
 
-[CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv) に **CJK Search（日中韓検索）**・**Static IIIF（静的 IIIF マニフェスト＆タイル生成）**・**Museum Theme（モダン／ミュージアムテーマ＆ダークモード）** の 3 つのアドオンと初期設定をあらかじめ組み込んだテンプレートです。
+複数の言語で公開するコレクションのための [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv) の「Built On」テンプレートです。
 
-4 つのリポジトリを clone して 8 つのファイルを手で書き換える代わりに、このページ右上の緑色の **「Use this template」** ボタンを押すだけで、すぐに自分の CSV と画像を入れてサイトを作れます。
+- **画面の言語を選べる**: 画面の文言は、言語ごとに 1 つのファイル（`_data/locale/`）から読みます。英語・日本語・スペイン語・ドイツ語が入っています。`_config.yml` の `lang:` で選び、ファイルを 1 つ写せば言語を足せます。
+- **複数の言語を同時に作る**: `_config.yml` の `languages:` に並べると、1 つのリポジトリから言語ごとのサイトを作り、メニューに切り替えのリンクを出します。
+- **CJK Search（日中韓検索）・Static IIIF・Museum Theme** を組み込み済みです。
+
+デモは英語（サイトの直下）と日本語（`/ja/`）で組み立てます。詳しくは [docs/localization.md](docs/localization.md)（英語）を見てください。
 
 ---
 
@@ -38,6 +42,7 @@
      bundle exec jekyll s
      ```
      `http://localhost:4000/` を開くと、CJK 検索・Universal Viewer 表示・モダンテーマ（ダークモード切替・グリッド／リスト切替）が最初から動きます。
+     これは最初の言語だけを組み立てます。全言語（`/ja/` を含む）は `bundle exec rake multilingual_serve` で組み立てて出します。
    - **大きい画像の IIIF Level 0 タイルを作る（任意、要 `vips`）**:
      ```sh
      bundle exec rake generate_iiif
@@ -49,6 +54,13 @@
      3. コミットして `main` に push すると、同梱済みの `.github/workflows/pages.yml` が自動でビルド・公開します。
 
 ---
+
+## 画面の言語
+
+- `_config.yml`: `lang: en` と、言語の一覧 `languages:`（デモは英語と日本語）。1 言語のサイトなら `languages:` を消します。
+- `_data/locale/<lang>.yml`: 画面の文言。言語ごとに 1 ファイル。ファイルに無い項目は英語で出ます。
+- `_config.ja.yml`・`pages/about.ja.md`・`_data/locale/ja.yml` の `config_labels`: デモの日本語版の副題、「このサイトについて」、メニューと項目名。
+- `bundle exec rake multilingual` で全言語を組み立てます（GitHub Pages の workflow もこれを走らせます）。`bundle exec rake multilingual_serve` で http://localhost:4000/ に出して確かめられます。
 
 ## あらかじめ組み込まれているもの
 
