@@ -1,0 +1,89 @@
+# es interface text, migrated from CB-Translate
+# (https://github.com/CollectionBuilder/cb-translate) by _tools/migrate_cb_translate.py.
+# Keys not listed here fall back to English; see en.yml for the full list.
+
+
+# Site-wide: header, navigation, footer, credits
+back_to_top: "Volver al Principio"
+back_to_top_hidden: "Volver al Principio"
+built_with: "construido con"
+close: "Cerrar"
+featured_image: "Imagen Destacada"
+last_updated: "Última Actualización"
+search: "Buscar"
+skip_to_content: "Saltar al contenido principal"
+technical_credits: "Créditos Técnicos - CollectionBuilder"
+toc_title: "Contenidos"
+
+# Home page
+carousel_next: "Siguiente"
+carousel_prev: "Anterior"
+description: "Descripción"
+learn_more: "Aprende más &raquo;"
+locations: "Ubicaciones"
+sample_items: "Elementos de Muestra"
+source_code: "Código Fuente"
+time_span: "Período de Tiempo"
+top_subjects: "Temas Principales"
+view_item: "Ver Elemento"
+view_table: "Ver tabla"
+view_timeline: "Ver Línea de Tiempo"
+
+# Browse page (including the advanced search window)
+filter_items: "Filtrar elementos"
+filter_placeholder: "Filtrar"
+loading: "Cargando"
+random: "Aleatorio"
+reset: "Restablecer"
+sort_by: "Ordenar por"
+title: "Título"
+view_full_record: "Ver Registro Completo"
+
+# Search page
+search_help_intro: "Estas opciones avanzadas se pueden agregar a su consulta en el cuadro de búsqueda para refinar sus resultados:"
+search_op_boost: "Término de impulso: agregue <code>^</code> más un número para aumentar la relevancia de un término en su consulta, por ejemplo <code>foo^10</code>. Esto puede ayudar a reducir el desorden de resultados no relacionados si uno de sus términos es el más importante."
+search_op_fuzzy: "Coincidencia difusa: agregue <code>~</code> más un número al final de su consulta para especificar un mayor nivel de imprecisión en la búsqueda, por ejemplo <code>foo~1</code>. Esto puede ayudar con los errores de ortografía."
+search_op_wildcard: "Comodines: agregue <code>*</code> para hacer coincidir cualquier carácter(es), por ejemplo <code>foo*</code>, <code>*oo</code>. Esto es útil para usar una raíz para encontrar palabras con todos los finales relacionados."
+search_options: "Opciones de Búsqueda"
+search_options_heading: "Opciones de Búsqueda"
+search_placeholder: "Ingrese su término de búsqueda..."
+
+# Item pages
+back_to_browse: "Volver a Navegar"
+click_full_screen: "Haga clic para ver a pantalla completa"
+home: "Inicio"
+items: "Elementos"
+items_unit: "Elementos"
+link_to_object: "Enlace al Objeto"
+next: "Siguiente"
+next_item: "Siguiente Elemento"
+pdf_not_rendering: "El PDF no se está renderizando en su navegador, por favor use el botón de abajo para descargar el PDF."
+previous: "Anterior"
+previous_item: "Elemento Anterior"
+rights: "Derechos"
+rights_label: "Derechos"
+rights_standardized: "Derechos Estandarizados"
+view_on_map: "Ver en el Mapa"
+view_on_timeline: "Ver en la Línea de Tiempo"
+view_on_vimeo: "Ver en Vimeo"
+view_on_youtube: "Ver en YouTube"
+view_transcript: "Ver Transcripción"
+
+# Data page and download windows
+collection_data: "Datos de la Colección"
+dl_complete: "Metadatos Completos"
+dl_complete_desc: "Todos los campos de metadatos para todos los elementos de la colección, disponibles como una hoja de cálculo CSV (utilizable en Excel, Google Sheets y programas similares) o un archivo JSON (a menudo utilizado con aplicaciones web)."
+dl_facets: "Facetas de Metadatos"
+dl_facets_desc: "Lista de valores únicos y su recuento para campos de metadatos específicos, útil para comprender el contenido de los campos."
+dl_intro: "Descargue los datos de esta colección en una variedad de formatos reutilizables."
+dl_locations_desc: "Valores únicos y recuentos de metadatos de ubicación, útiles para la visualización y el análisis adicionales de los nombres de lugares de esta colección."
+dl_source_desc: "Repositorio de GitHub que contiene el código fuente de este proyecto construido con <a href='https://github.com/CollectionBuilder/collectionbuilder-csv' target='_blank' rel='noopener'>CollectionBuilder-CSV</a>."
+dl_subjects: "Metadatos de Temas"
+dl_subjects_desc: "Valores únicos y recuentos de metadatos de temas, útiles para analizar más a fondo el contenido de esta colección."
+dl_timeline_desc: "Una exportación de datos JSON centrada en el tiempo diseñada para su uso con <a href='https://timeline.knightlab.com/' target='_blank' rel='noopener'>TimelineJS</a>."
+download_data: "Descargar Datos"
+link: "Enlace"
+timeline: "Línea de Tiempo"
+
+# Map and timeline pages
+map_items: "Elementos"

@@ -1,3 +1,4 @@
+{%- assign t = site.data.locale[site.lang] -%}
 {% comment %}
 
     Embed PDF so that it directly loads on the item page.
@@ -7,6 +8,6 @@
 {% endcomment %}
 <div class="ratio" style="--bs-aspect-ratio: 115%;">
     <object title="PDF file of {{ page.title }}" data="{{ page.object_location | relative_url }}" type="application/pdf" width="100%" >
-        <p>The PDF is not rendering in your browser, please use the button below to download the PDF.</p>
+        <p>{{ t.pdf_not_rendering | default: "The PDF is not rendering in your browser, please use the button below to download the PDF." }}</p>
     </object>
 </div>

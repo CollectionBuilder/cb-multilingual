@@ -1,0 +1,247 @@
+# CollectionBuilder-CSV interface text (English)
+#
+# Every word the templates print around your collection (button labels,
+# headings, placeholders, screen-reader text) is listed here.
+#
+# To translate the interface into another language:
+#   1. Copy this file to _data/locale/<lang>.yml  (for example fr.yml)
+#   2. Translate the values on the right of each colon. Do not change the keys.
+#   3. Set  lang: <lang>  in _config.yml
+# A key you leave out (or a language file that does not exist) falls back to
+# the English text, so a partial translation is fine.
+#
+# Notes
+#   - %n, %total, %s and %e are placeholders filled in by the page. Keep them.
+#   - Values may contain HTML (links, <code>); keep the tags.
+#   - Quote values that contain a colon or start with a special character.
+#   - Metadata field names and nav labels come from _data/config-*.csv,
+#     and the collection's own text from your metadata CSV; translate those there.
+
+# ============================================================
+# Site-wide: header, navigation, footer, credits
+# ============================================================
+back_to_top: "Back to Top"
+back_to_top_hidden: "Back to top"
+built_with: "built with"
+close: "Close"
+credits_p1: "This digital collection was built with <a href=\"https://collectionbuilder.github.io/\">CollectionBuilder</a>, an open source framework for creating digital collection and exhibit websites that is developed by librarians at the University of Idaho Library following the <a href=\"https://lib-static.github.io\">Lib-Static</a> methodology."
+credits_p2: "The projects uses the <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a> template and the static site generator <a href=\"https://jekyllrb.com/\">Jekyll</a> to create an engaging, metadata-driven interface for exploring the collection contents."
+featured_image: "Featured Image"
+last_updated: "Last updated"
+open_navigation: "Open navigation"
+org_home_suffix: " home"
+search: "Search"
+search_collection_items: "Search collection items"
+skip_to_content: "Skip to main content"
+technical: "Technical"
+technical_credits: "Technical Credits - CollectionBuilder"
+toc_title: "Contents"
+toggle_navigation: "Toggle navigation"
+up_arrow: "Up Arrow"
+visit_banner_record: "Visit background image record"
+
+# ============================================================
+# Home page
+# ============================================================
+carousel_next: "Next"
+carousel_prev: "Previous"
+collection_as_data: "Collection as Data"
+collection_as_data_desc: "Download this collection's metadata in a variety of reusable formats."
+content: "Content"
+description: "Description"
+dli_facets_json: "Facets JSON"
+dli_geodata_json: "Geodata JSON"
+dli_locations_csv: "Locations CSV"
+dli_locations_json: "Locations JSON"
+dli_metadata_csv: "Metadata CSV"
+dli_metadata_json: "Metadata JSON"
+dli_subjects_csv: "Subjects CSV"
+dli_subjects_json: "Subjects JSON"
+dli_timeline_json: "Timeline JSON"
+learn_more: "Learn More &raquo;"
+locations: "Locations"
+other: "OTHER"
+sample_items: "Sample Items"
+slide: "Slide"
+source_code: "Source Code"
+time_span: "Time Span"
+to: "to"
+top_subjects: "Top Subjects"
+total_items: "TOTAL ITEMS"
+view_item: "View Item"
+view_table: "View table"
+view_timeline: "View Timeline"
+
+# ============================================================
+# Browse page (including the advanced search window)
+# ============================================================
+add_another_field: "Add Another Field"
+add_field: "Add Field"
+advanced_search: "Advanced Search..."
+advanced_search_title: "Advanced Search"
+advanced_short: "Advanced"
+advanced_short_suffix: " Search"
+all_fields: "All Fields"
+boolean_option: "Boolean option"
+content_type: "Content Type"
+date_from: "from %s"
+date_range: "%s to %e"
+date_until: "until %e"
+end_date: "End Date"
+enter_search_term: "Enter search term"
+filter_items: "Filter items"
+filter_options: "Filter options"
+filter_placeholder: "Filter ... "
+link_to: "link to"
+loading: "Loading..."
+metadata_field: "Metadata Field"
+n_of_total: "%n of %total items"
+op_and: "AND"
+op_not: "NOT"
+op_or: "OR"
+random: "Random"
+remove_condition: "Remove condition"
+reset: "Reset"
+search_term: "Search term"
+select_filter_field: "select search field to filter"
+sort_by: "Sort by"
+start_date: "Start Date"
+title: "Title"
+view_full_record: "View Full Record"
+
+# ============================================================
+# Search page
+# ============================================================
+results_found: "%n Results found"
+search_help_intro: "These advanced options can be added to your query in the search box to refine your results:"
+search_op_boost: "Boost term: add <code>^</code> plus a number to boost the relevance of a term in your query, e.g. <code>foo^10</code>. This can help reduce clutter of unrelated results if one of your terms is most important."
+search_op_field: "Search a specific field: use the field name, colon, then your query, e.g. <code>title:foo</code>, <code>date:1911</code>, <code>subject:tree</code>. In this collection you can use "
+search_op_field_end: "."
+search_op_fuzzy: "Fuzzy match: add <code>~</code> plus a number at the end of your query to specify a higher level of fuzziness in search, e.g. <code>foo~1</code>. This can help with misspellings."
+search_op_wildcard: "Wildcards: add <code>*</code> to match any character(s), e.g. <code>foo*</code>, <code>*oo</code>. This is helpful for using a root to find words with all related endings."
+search_options: "Search Options"
+search_options_heading: "Lunr Search Options"
+search_placeholder: "Enter your search term..."
+search_terms: "Search terms"
+
+# ============================================================
+# Item pages
+# ============================================================
+attribution: "Attribution"
+back_to_browse: "Back to Browse"
+citation: "Citation:"
+click_full_screen: "Click to view full screen"
+compare_images: "Compare Images"
+comparison_needs_two: "Image comparison items require two child image items."
+download: "Download"
+home: "Home"
+item_info: "Item Info"
+item_n: "Item %n"
+item_n_of: "Item %n of %total"
+item_options: "Item options"
+items: "Items"
+items_unit: "Items"
+jump_to_item_info: "Jump to Item Info"
+link_to_object: "Link to Object"
+next: "Next &raquo;"
+next_item: "Next Item"
+pdf_not_rendering: "The PDF is not rendering in your browser, please use the button below to download the PDF."
+previous: "&laquo; Previous"
+previous_item: "Previous Item"
+rights: "Rights"
+rights_label: "Rights:"
+rights_standardized: "Standardized Rights:"
+view_on_full_map: "View on Full Map"
+view_on_map: "View on Map"
+view_on_timeline: "View on Timeline"
+view_on_vimeo: "View on Vimeo"
+view_on_youtube: "View on YouTube"
+view_transcript: "View Transcript"
+
+# ============================================================
+# Data page and download windows
+# ============================================================
+all: "All"
+collection_data: "Collection Data"
+dl_complete: "Complete Metadata"
+dl_complete_desc: "All metadata fields for all collection items, available as a CSV spreadsheet (usable in Excel, Google Sheets, and similar programs) or JSON file (often used with web applications)."
+dl_facets: "Metadata Facets"
+dl_facets_desc: "List of unique values and their count for specific metadata fields, useful for understanding content of the fields."
+dl_facets_json: "Facets JSON"
+dl_geo_desc: "Metadata for all collection items that have geographic coordinates in <a href=\"https://en.wikipedia.org/wiki/GeoJSON\">GeoJSON</a> format, useful for further exploration and analysis of this collection through a geographical lens."
+dl_geodata_json: "Geodata JSON"
+dl_intro: "Download this collection's data in a variety of reusable formats."
+dl_locations_csv: "Locations CSV"
+dl_locations_desc: "Unique values and counts of location metadata, useful for further visualization and analysis of this collection's place names."
+dl_locations_json: "Locations JSON"
+dl_metadata_csv: "Metadata CSV"
+dl_metadata_json: "Metadata JSON"
+dl_source: "Website Source Code"
+dl_source_desc: "GitHub repository containing source code for this project built with <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a>."
+dl_subjects: "Subject Metadata"
+dl_subjects_csv: "Subjects CSV"
+dl_subjects_desc: "Unique values and counts of subject metadata, useful for further analyzing the content of this collection."
+dl_subjects_json: "Subjects JSON"
+dl_timeline_desc: "A time-focused JSON data export designed for use with <a href=\"https://timeline.knightlab.com/\">TimelineJS</a>."
+dl_timeline_json: "TimelineJS JSON"
+download_data: "Download Data"
+link: "Link"
+timeline: "Timeline"
+
+# ============================================================
+# Map and timeline pages
+# ============================================================
+map_cluster_of: "cluster of"
+map_heading: "Map of Collection Items"
+map_items: "items"
+map_search_placeholder: "Search map items..."
+map_search_title: "Search Map Items"
+year_nav: "Year"
+
+# ============================================================
+# Optional: labels for item display templates (badges on browse/home/item pages)
+# Without this block the template name is shown in upper case, e.g. "COMPOUND OBJECT".
+# ============================================================
+# template_labels:
+#   iiif: IIIF image
+#   image: Image
+#   record: Record
+#   pdf: PDF
+#   video: Video
+#   audio: Audio
+#   compound_object: Compound object
+#   multiple: Multiple images
+
+# ============================================================
+# Optional: DataTables interface text on the Data page
+# Without this block DataTables uses its built-in English. Copy the options from
+# https://datatables.net/plug-ins/i18n/ (as YAML) when translating.
+# ============================================================
+# datatables:
+#   search: "Search:"
+#   lengthMenu: "Show _MENU_ entries"
+#   info: "Showing _START_ to _END_ of _TOTAL_ entries"
+
+# ============================================================
+# Built-in add-ons of this template: Museum Theme, CJK Search, Static IIIF,
+# and the language switch
+# ============================================================
+language: "Language"
+search_heading: "Search the collection"
+search_examples: "Try:"
+browse_by_era: "Browse by period"
+featured_items: "Selected items"
+all_items: "All items"
+browse_all: "Browse all"
+color_mode_toggle: "Switch between light and dark"
+view_mode: "View mode"
+view_grid: "Grid"
+view_list: "List"
+iiif_manifest: "IIIF Manifest"
+open_in_mirador: "Open in Mirador"
+# %s: the searched fields (from _data/config-search.csv)
+cjk_search_help: "Search finds the words you type anywhere in %s, in any language, including Chinese, Japanese and Korean:"
+cjk_search_all_words: "All words: separate words with spaces to find items that contain every one of them, e.g. <code>map 1911</code>."
+cjk_search_part_of_word: "Part of a word: Chinese, Japanese and Korean text matches anywhere inside a title or description, e.g. <code>大學</code> finds <code>東京帝國大學</code>. The last English word matches as a beginning, e.g. <code>photo</code> finds <code>photograph</code>."
+cjk_search_variants: "Variant forms: old and new forms of kanji (<code>圖</code> / <code>図</code>), hiragana and katakana, and full-width and half-width letters are treated as the same."
+cjk_search_typos: "Small typos: English words of five or more letters allow one wrong letter."

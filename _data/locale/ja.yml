@@ -1,0 +1,288 @@
+# 日本語のインターフェース文言 (Japanese interface text)
+# Copy of en.yml with the values translated. Keys left out fall back to English.
+
+
+# ============================================================
+# Site-wide: header, navigation, footer, credits
+# ============================================================
+back_to_top: "ページの先頭へ"
+back_to_top_hidden: "ページの先頭へ"
+built_with: "使用ツール"
+close: "閉じる"
+credits_p1: "このデジタルコレクションは、オープンソースのフレームワーク <a href=\"https://collectionbuilder.github.io/\">CollectionBuilder</a> で作っています。CollectionBuilder は、アイダホ大学図書館のライブラリアンが <a href=\"https://lib-static.github.io\">Lib-Static</a> の考え方に沿って開発しています。"
+credits_p2: "テンプレートは <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a>、静的サイトの生成には <a href=\"https://jekyllrb.com/\">Jekyll</a> を使っています。"
+featured_image: "この画像の資料"
+last_updated: "最終更新"
+open_navigation: "メニューを開く"
+org_home_suffix: "のホームページ"
+search: "検索"
+search_collection_items: "資料を検索"
+skip_to_content: "本文へ移動"
+technical: "技術情報"
+technical_credits: "技術情報（CollectionBuilder）"
+toc_title: "目次"
+toggle_navigation: "メニューを開く"
+up_arrow: "上向きの矢印"
+visit_banner_record: "背景画像の資料を見る"
+
+# ============================================================
+# Home page
+# ============================================================
+carousel_next: "次へ"
+carousel_prev: "前へ"
+collection_as_data: "データとして公開"
+collection_as_data_desc: "この目録のメタデータを、再利用しやすい形式で取り出せます。"
+content: "収録内容"
+description: "説明"
+dli_facets_json: "項目別集計 JSON"
+dli_geodata_json: "位置情報 JSON"
+dli_locations_csv: "地名 CSV"
+dli_locations_json: "地名 JSON"
+dli_metadata_csv: "目録 CSV"
+dli_metadata_json: "目録 JSON"
+dli_subjects_csv: "主題 CSV"
+dli_subjects_json: "主題 JSON"
+dli_timeline_json: "年表 JSON"
+learn_more: "詳しくはこちら &raquo;"
+locations: "地名"
+other: "その他"
+sample_items: "資料の例"
+slide: "スライド"
+source_code: "ソースコード"
+time_span: "収録期間"
+to: "〜"
+top_subjects: "主な主題"
+total_items: "件（合計）"
+view_item: "資料を見る"
+view_table: "一覧表を見る"
+view_timeline: "年表を見る"
+
+# ============================================================
+# Browse page (including the advanced search window)
+# ============================================================
+add_another_field: "条件を追加"
+add_field: "条件を追加"
+advanced_search: "詳細検索…"
+advanced_search_title: "詳細検索"
+advanced_short: "詳細"
+advanced_short_suffix: "検索"
+all_fields: "すべての項目"
+boolean_option: "条件のつなぎ方"
+content_type: "資料の形式"
+date_from: "%s以降"
+date_range: "%s〜%e"
+date_until: "%e以前"
+end_date: "終了年"
+enter_search_term: "検索語を入力"
+filter_items: "絞り込む"
+filter_options: "絞り込む項目"
+filter_placeholder: "絞り込む語を入力"
+link_to: "リンク先："
+loading: "読み込み中…"
+metadata_field: "検索する項目"
+n_of_total: "%total 件中 %n 件"
+op_and: "かつ"
+op_not: "除く"
+op_or: "または"
+random: "ランダム"
+remove_condition: "条件を削除"
+reset: "解除"
+search_term: "検索語"
+select_filter_field: "絞り込む項目を選ぶ"
+sort_by: "並べ替え："
+start_date: "開始年"
+title: "資料名"
+view_full_record: "詳しく見る"
+
+# ============================================================
+# Search page
+# ============================================================
+results_found: "%n 件見つかりました"
+search_help_intro: "検索語の後ろに次の書き方を足すと、結果を絞り込めます。"
+search_op_boost: "重み付け：語の後ろに <code>^</code> と数字を付けると、その語を重視します。例：<code>foo^10</code>。複数の語のうち、特に大事な語があるときに使います。"
+search_op_field: "項目を指定する：項目名、コロン、検索語の順に書きます。例：<code>title:foo</code>、<code>date:1911</code>、<code>subject:tree</code>。この目録で使える項目は "
+search_op_field_end: "。"
+search_op_fuzzy: "あいまい検索：検索語の後ろに <code>~</code> と数字を付けます。例：<code>foo~1</code>。数字が大きいほど、ゆれを許します。表記ゆれの吸収に使えます。"
+search_op_wildcard: "ワイルドカード：<code>*</code> は任意の文字列を表します。例：<code>foo*</code>、<code>*oo</code>。語の前半や後半だけで探すときに便利です。"
+search_options: "検索のしかた"
+search_options_heading: "検索のしかた"
+search_placeholder: "資料名・作者・解説などを入力"
+search_terms: "検索語"
+
+# ============================================================
+# Item pages
+# ============================================================
+attribution: "引用するとき"
+back_to_browse: "一覧に戻る"
+citation: "表記例"
+click_full_screen: "クリックで全画面表示"
+compare_images: "画像を比べる"
+comparison_needs_two: "画像の比較には、2 つの子資料（画像）が必要です。"
+download: "ダウンロード"
+home: "ホーム"
+item_info: "書誌情報"
+item_n: "資料 %n"
+item_n_of: "%total 点中 %n 点目"
+item_options: "資料の操作"
+items: "資料"
+items_unit: "点"
+jump_to_item_info: "書誌情報へ移動"
+link_to_object: "資料へのリンク"
+next: "次の資料 &raquo;"
+next_item: "次の資料"
+pdf_not_rendering: "お使いのブラウザでは PDF を表示できません。下のボタンから PDF をダウンロードしてください。"
+previous: "&laquo; 前の資料"
+previous_item: "前の資料"
+rights: "利用条件"
+rights_label: "利用条件"
+rights_standardized: "ライセンス"
+view_on_full_map: "大きな地図で見る"
+view_on_map: "地図で見る"
+view_on_timeline: "年表で見る"
+view_on_vimeo: "Vimeoで見る"
+view_on_youtube: "YouTubeで見る"
+view_transcript: "書き起こしを見る"
+
+# ============================================================
+# Data page and download windows
+# ============================================================
+all: "すべて"
+collection_data: "目録データのダウンロード"
+dl_complete: "目録の全項目"
+dl_complete_desc: "すべての資料の全項目です。CSV（Excel・Google スプレッドシートで開けます）と JSON（ウェブアプリ向け）があります。"
+dl_facets: "項目ごとの値の一覧"
+dl_facets_desc: "時代・資料種別・作者などの項目について、値とその件数をまとめたものです。"
+dl_facets_json: "JSON"
+dl_geo_desc: "緯度経度のある資料の情報を <a href=\"https://ja.wikipedia.org/wiki/GeoJSON\">GeoJSON</a> 形式でまとめたものです。地理的な分析に使えます。"
+dl_geodata_json: "位置情報 JSON"
+dl_intro: "目録データを、再利用しやすい形式で取り出せます。"
+dl_locations_csv: "地名 CSV"
+dl_locations_desc: "地名の値とその件数をまとめたものです。地名の可視化や分析に使えます。"
+dl_locations_json: "地名 JSON"
+dl_metadata_csv: "CSV"
+dl_metadata_json: "JSON"
+dl_source: "サイトのソースコード"
+dl_source_desc: "このサイトのソースコードです。<a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a> をもとに作っています。"
+dl_subjects: "主題の一覧"
+dl_subjects_csv: "主題 CSV"
+dl_subjects_desc: "主題の値とその件数をまとめたものです。この目録の内容を分析するときに使えます。"
+dl_subjects_json: "主題 JSON"
+dl_timeline_desc: "年表用の JSON です。<a href=\"https://timeline.knightlab.com/\">TimelineJS</a> で使えます。"
+dl_timeline_json: "JSON"
+download_data: "ダウンロード"
+link: "リンク"
+timeline: "年表"
+
+# ============================================================
+# Map and timeline pages
+# ============================================================
+map_cluster_of: "クラスター:"
+map_heading: "資料の地図"
+map_items: "件"
+map_search_placeholder: "地図上の資料を検索…"
+map_search_title: "地図上の資料を検索"
+year_nav: "年へ移動"
+
+# ============================================================
+# Item display template labels (badges on browse/home/item pages)
+# ============================================================
+template_labels:
+  iiif: IIIF 画像
+  image: 画像
+  record: 書誌のみ
+  pdf: PDF
+  video: 動画
+  audio: 音声
+  compound_object: 複合資料
+  multiple: 複数の画像
+  image_comparison: 画像の比較
+  panorama: パノラマ
+
+# ============================================================
+# DataTables interface text on the Data page
+# ============================================================
+datatables:
+  search: 表内を検索：
+  lengthMenu: _MENU_ 件ずつ表示
+  lengthLabels:
+    '-1': すべて
+  info: 全 _TOTAL_ 件中 _START_〜_END_ 件
+  infoEmpty: 0 件
+  infoFiltered: （全 _MAX_ 件から絞り込み）
+  zeroRecords: 該当する資料はありません
+  emptyTable: データがありません
+  loadingRecords: 読み込み中…
+  paginate:
+    first: 最初
+    last: 最後
+    next: 次へ
+    previous: 前へ
+  aria:
+    paginate:
+      first: 最初のページ
+      previous: 前のページ
+      next: 次のページ
+      last: 最後のページ
+  buttons:
+    csv: CSV
+    excel: Excel
+
+# ============================================================
+# Built-in add-ons of this template: Museum Theme, CJK Search, Static IIIF,
+# and the language switch
+# ============================================================
+language: "言語"
+search_heading: "コレクションを検索"
+search_examples: "例:"
+browse_by_era: "時代から見る"
+featured_items: "選んだ資料"
+all_items: "すべての資料"
+browse_all: "すべて見る"
+color_mode_toggle: "ライト／ダークの切り替え"
+view_mode: "表示のしかた"
+view_grid: "グリッド"
+view_list: "リスト"
+iiif_manifest: "IIIF マニフェスト"
+open_in_mirador: "Mirador で開く"
+cjk_search_help: "%s のどこかに、入力した語を含む資料を探します。中国語・日本語・韓国語を含め、どの言語でも検索できます。"
+cjk_search_all_words: "すべての語: 語をスペースで区切ると、そのすべてを含む資料が見つかります（例: <code>map 1911</code>）。"
+cjk_search_part_of_word: "語の一部: 中国語・日本語・韓国語は、題名や解説の途中にある語にも一致します（例: <code>大學</code> で <code>東京帝國大學</code> が見つかります）。英語の最後の語は前方一致です（例: <code>photo</code> で <code>photograph</code> が見つかります）。"
+cjk_search_variants: "異体字など: 漢字の旧字と新字（<code>圖</code> / <code>図</code>）、ひらがなとカタカナ、全角と半角を同じものとして扱います。"
+cjk_search_typos: "小さな打ち間違い: 5 文字以上の英単語は、1 文字の違いを許します。"
+
+# ============================================================
+# Labels from this site's _data/config-*.csv, for the Japanese build of a
+# multilingual site (see docs/localization.md). These match the demo data:
+# change them along with your own config CSVs.
+# ============================================================
+config_labels:
+  config-nav:
+    /: ホーム
+    /browse.html: 一覧
+    /subjects.html: 主題
+    /locations.html: 地名
+    /map.html: 地図
+    /timeline.html: 年表
+    /data.html: データ
+    /about.html: このサイトについて
+  config-metadata:
+    title: 題名
+    creator: 作成者
+    date: 作成日
+    description: 解説
+    subject: 主題
+    location: 場所
+    latitude: 緯度
+    longitude: 経度
+    source: 出典
+    identifier: 出典の識別子
+    type: 種類
+    format: 形式
+    language: 言語
+  config-browse:
+    date: { display_name: 日付, sort_name: 作成日 }
+  config-table:
+    title: 題名
+    date: 日付
+    description: 解説
+    subject: 主題
