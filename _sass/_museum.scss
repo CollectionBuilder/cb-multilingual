@@ -22,7 +22,9 @@
     (fonts not loaded fall back to the system fonts in each stack).
     No font files ship with the theme. For the Latin defaults:
         font-cdn: '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400..700;1,400..700&family=Source+Serif+4:wght@400..700&display=swap" rel="stylesheet">'
-    For Japanese, Noto Serif JP and Noto Sans JP in the same way.
+    For Japanese, load Noto Sans / Noto Serif as well as the JP fonts
+    (they carry the Latin text, see :lang(ja) below):
+        font-cdn: '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif:wght@500;600;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">'
 */
 
 :root {
@@ -70,8 +72,12 @@
    A serif heading font is the convention for museum and rare-book sites in
    all three languages; body text stays sans for screen legibility. */
 :lang(ja) {
-    --museum-serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
-    --museum-sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    /* Latin first: Noto Sans JP / Noto Serif JP draw the macron of ā ī ū
+       off to the right of the letter, so romanised titles look wrong.
+       Noto Sans / Noto Serif cover Latin only; kana and kanji fall
+       through to the JP fonts. */
+    --museum-serif: "Noto Serif", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    --museum-sans: "Noto Sans", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
     --museum-heading-tracking: 0.05em;
     --museum-body-leading: 1.9;
 }
@@ -743,6 +749,9 @@ h2 > a.btn-outline-dark[href="#metadata"] {
 #item-metadata dt, #item-metadata dd { padding: 0.8rem 0; border-top: 1px solid var(--museum-line); }
 #item-metadata dt:first-of-type, #item-metadata dt:first-of-type + dd { border-top: none; }
 #item-metadata dt { padding-right: 1.5rem; }
+/* long field names without spaces ("translators(t)/revisers(r)/editors(e)")
+   and long values (URLs) wrap instead of running into the next column */
+#item-metadata dt, #item-metadata dd { overflow-wrap: anywhere; }
 @media (max-width: 575.98px) {
     #item-metadata { padding: 0.25rem 1rem; }
     #item-metadata dd { border-top: none; padding-top: 0; }
