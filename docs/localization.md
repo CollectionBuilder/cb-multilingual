@@ -92,7 +92,7 @@ published once. Static IIIF manifests are written by the first build only.
 
 How it works: `_plugins/cb_multilingual.rb` (language links, page variants and
 config labels), `rakelib/multilingual.rake` (the builds), `_includes/lang-switch.html`
-(the switch) and `hreflang` links in `_includes/head/head.html`.
+(the switch, placed in the menu by `_includes/museum-nav-extra.html`) and `hreflang` links in `_includes/head/head.html`.
 
 ## Status of the included translations
 
