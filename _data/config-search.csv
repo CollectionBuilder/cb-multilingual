@@ -1,7 +1,10 @@
 field,index,display
 title,true,true
+title_original,true,true
+alternative,true,false
 date,true,true
 creator,true,false
 description,true,true
+description_original,true,false
 subject,true,true
 location,true,false
