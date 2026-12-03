@@ -59,9 +59,9 @@ This template starts from upstream [CollectionBuilder/collectionbuilder-csv](htt
    - `pages/search.md` (`layout: search-cjk`) and `pages/browse.md` (`layout: browse-cjk`) are wired up.
 2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)** ([`static_iiif`](https://github.com/nakamura196/static_iiif) gem)
    - Generates IIIF Presentation 3 manifests (`/iiif/3/<objectid>/manifest.json`) at build time from your metadata CSV for single-image and compound items in `objects/`.
-   - Includes the `iiif` item layout (`display_template: iiif`) with Universal Viewer and a Mirador button, plus `bundle exec rake generate_iiif` for static IIIF Image API level 0 tiles.
+   - Includes the `iiif` item layout (`display_template: iiif`) with Universal Viewer and a Mirador button, plus `bundle exec rake generate_iiif` for static IIIF Image API level 0 tiles. The demo items `demo_001` (one image) and `demo_018` (two images) use this layout; change `display_template` in the CSV to try others.
 3. **[museum-theme_cb-add-on](https://github.com/nakamura196/museum-theme_cb-add-on)**
-   - Two styles (`modern` and `museum`) switched in `_data/theme.yml` (`theme-style: modern`), with a light/dark mode toggle (`color-mode-toggle: true`), a Browse/Search grid/list view toggle, and an optional `home-museum` home page layout.
+   - Two styles (`modern` and `museum`) switched in `_data/theme.yml` (`theme-style: museum`, the default here), with a light/dark mode toggle (`color-mode-toggle: true`), a Browse/Search grid/list view toggle, and an optional `home-museum` home page layout.
 4. **Pre-configured CB-CSV conveniences**
    - `.gitignore` no longer ignores `objects/`, so your local images and generated IIIF tiles can be committed directly.
    - `sass: silence_deprecations: [if-function]` in `_config.yml` keeps the build log clean on Dart Sass.
