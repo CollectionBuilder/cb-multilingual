@@ -267,13 +267,17 @@ config_labels:
     /about.html: このサイトについて
   config-metadata:
     title: 題名
+    title_original: 原題
+    alternative: 別の題名
     creator: 作成者
     date: 作成日
     description: 解説
+    description_original: 原文の解説
     subject: 主題
     location: 場所
     latitude: 緯度
     longitude: 経度
+    holding: 所蔵
     source: 出典
     identifier: 出典の識別子
     type: 種類
