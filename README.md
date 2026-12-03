@@ -66,7 +66,7 @@ This template starts from upstream [CollectionBuilder/collectionbuilder-csv](htt
 
 1. **[cjk-search_cb-add-on](https://github.com/nakamura196/cjk-search_cb-add-on)** (a copy of the [`cjk_index`](https://rubygems.org/gems/cjk_index) gem's Jekyll plugin, in `_plugins/cjk_index/`)
    - Overlapping 2-character (bigram) search index for Chinese, Japanese, and Korean text, built at Jekyll build time from `_data/config-search.csv`.
-   - Matches old/new kanji (`圖` / `図`), hiragana/katakana, and Traditional/Simplified Chinese (`實錄` / `实录`) with `variants: [ja, zh]` in `_config.yml`.
+   - Matches old/new kanji (`圖` / `図`), hiragana/katakana, and Traditional/Simplified Chinese (`圖說` / `图说`) with `variants: [ja, zh-safe]` in `_config.yml`. `zh-safe` keeps Japanese pairs such as `後` / `后` apart; use `zh` for Chinese sites.
    - `pages/search.md` (`layout: search-cjk`) and `pages/browse.md` (`layout: browse-cjk`) are wired up.
 2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)** (a copy of the [`static_iiif`](https://github.com/nakamura196/static_iiif) gem, in `_plugins/static_iiif/`)
    - Generates IIIF Presentation 3 manifests (`/iiif/3/<objectid>/manifest.json`) at build time from your metadata CSV for single-image and compound items in `objects/`.

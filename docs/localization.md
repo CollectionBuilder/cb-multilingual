@@ -99,7 +99,8 @@ config labels), `rakelib/multilingual.rake` (the builds), `_includes/lang-switch
 - `ja.yml`: all keys.
 - `es.yml`, `de.yml`: moved from [CB-Translate](https://github.com/CollectionBuilder/cb-translate)
   with `_tools/migrate_cb_translate.py`. Text added to CollectionBuilder-CSV after
-  CB-Translate's last update has no Spanish or German yet and shows in English.
+  CB-Translate's last update has no Spanish or German yet and shows in English
+  (100 of the 171 keys in `en.yml` as of December 2026).
   The keys that are missing are the ones not present in the file compared with `en.yml`.
 
 ## For template editors

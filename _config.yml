@@ -94,5 +94,7 @@ sass:
   silence_deprecations: [if-function]
 
 # CJK search variant normalization (cjk-search_cb-add-on)
+# zh-safe folds only Traditional/Simplified pairs that are one-to-one both ways,
+# so Japanese pairs such as 後/后 and 機/机 stay distinct. Use zh for Chinese sites.
 cjk_index:
-  variants: [ja, zh]
+  variants: [ja, zh-safe]
