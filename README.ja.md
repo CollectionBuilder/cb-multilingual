@@ -54,7 +54,7 @@
 
 本家の [CollectionBuilder/collectionbuilder-csv](https://github.com/CollectionBuilder/collectionbuilder-csv) に対して、[`build-template.zsh`](https://github.com/nakamura196/cb-ja-demo/blob/main/scripts/build-template.zsh) で次の 3 アドオンと 4 つの初期設定を適用しています。
 
-1. **[cjk-search_cb-add-on](https://github.com/nakamura196/cjk-search_cb-add-on)**（[`cjk_index`](https://rubygems.org/gems/cjk_index) gem）
+1. **[cjk-search_cb-add-on](https://github.com/nakamura196/cjk-search_cb-add-on)**（[`cjk_index`](https://rubygems.org/gems/cjk_index) gem の Jekyll プラグインの写しを `_plugins/cjk_index/` に同梱）
    - ビルド時に `_data/config-search.csv` から日中韓の 2 文字 N-gram（bigram）索引を生成します。
    - 旧字・新字（`圖` / `図`）、ひらがな・カタカナ、繁体字・簡体字（`實錄` / `实录`、`variants: [ja, zh]`）を同一視して検索できます。
 2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)**（[`static_iiif`](https://github.com/nakamura196/static_iiif) gem）

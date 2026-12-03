@@ -53,7 +53,7 @@ Instead of copying three add-on repositories and editing eight template files by
 
 This template starts from upstream [CollectionBuilder/collectionbuilder-csv](https://github.com/CollectionBuilder/collectionbuilder-csv) and applies three cb-add-ons plus four setup improvements via [`build-template.zsh`](https://github.com/nakamura196/cb-ja-demo/blob/main/scripts/build-template.zsh):
 
-1. **[cjk-search_cb-add-on](https://github.com/nakamura196/cjk-search_cb-add-on)** ([`cjk_index`](https://rubygems.org/gems/cjk_index) gem)
+1. **[cjk-search_cb-add-on](https://github.com/nakamura196/cjk-search_cb-add-on)** (a copy of the [`cjk_index`](https://rubygems.org/gems/cjk_index) gem's Jekyll plugin, in `_plugins/cjk_index/`)
    - Overlapping 2-character (bigram) search index for Chinese, Japanese, and Korean text, built at Jekyll build time from `_data/config-search.csv`.
    - Matches old/new kanji (`圖` / `図`), hiragana/katakana, and Traditional/Simplified Chinese (`實錄` / `实录`) with `variants: [ja, zh]` in `_config.yml`.
    - `pages/search.md` (`layout: search-cjk`) and `pages/browse.md` (`layout: browse-cjk`) are wired up.

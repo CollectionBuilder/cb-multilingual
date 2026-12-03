@@ -3,15 +3,11 @@
     Search page script for Chinese, Japanese and Korean text (cjk-search_cb-add-on).
     Used by the "search-cjk" layout, in place of js/lunr-js.html.
 
-    The search index is built when the site is built, by the cjk_index gem
+    The search index is built when the site is built, by the cjk_index plugin
     (assets/cjk-index/search.json, from the fields marked index=true in _data/config-search.csv).
     The results are shown the same way as js/lunr-js.html, with the matched text marked.
 
-    Needs: the cjk_index gem in the Gemfile, and in _config.yml:
-        cjk_index:
-          indexes:
-            - name: search
-              preset: collectionbuilder
+    Needs: the cjk_index plugin in _plugins/cjk_index/.
 
 {% endcomment %}
 {%- assign fields = site.data.config-search -%}
