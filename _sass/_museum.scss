@@ -805,8 +805,14 @@ h2 > a.btn-outline-dark[href="#metadata"] {
 @media (min-width: 1400px) { #home-banner, #about-feature { --museum-container: 1320px; } }
 /* hero: the banner include adds `padding: 4rem 0`, which left a strip of bare
    image under the scrim. The title box now sits on the image's bottom edge. */
-#home-banner { padding: 0 !important; }
-#home-banner #home-title-box { align-self: stretch; display: flex; flex-direction: column; justify-content: flex-end; }
+#home-banner { padding: 0 !important; flex-shrink: 0; } /* body is a full-height flex column; without this the banner shrinks on short screens and the title spills out */
+#home-banner #home-title-box { align-self: stretch; display: flex; flex-direction: column; justify-content: flex-end; justify-content: safe flex-end; }
+/* narrow screens: the title wraps to several lines, and flex-end alignment pushed the
+   overflow above the banner, under the sticky navbar ("safe" keeps it in view where
+   supported); a smaller top padding keeps the scrim from making the box that tall */
+@media (max-width: 575.98px) {
+    #home-banner #home-title-box > div { padding-top: 3rem !important; padding-bottom: 2rem !important; }
+}
 /* round icon buttons: the base theme sets font-size 40px on the link, so the
    icon sat on a 40px text line and drifted off-centre. Centre it geometrically. */
 #scroll-to-top { font-size: 1rem; line-height: 1; }
