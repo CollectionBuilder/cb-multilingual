@@ -79,6 +79,18 @@
    - 開発時（`jekyll s`）のみ `<meta name="referrer" content="no-referrer">` を出力（`localhost` からの Referer を拒否する外部 IIIF サーバの画像もローカルで表示できます）。
    - `.github/workflows/pages.yml`（Actions のコミット SHA 固定・`JEKYLL_ENV: production`）を同梱済み。
 
+### 写したファイル: 直しは元の gem へ
+
+次の 3 つは gem の写しで、`Gemfile` に gem を書かなくても動くように置いています。ここでは直さず、直しは元の gem に送ってください（issue か pull request）。写しは gem の側の道具で写し直します（`--check` で写しが一致しているかを確かめられます）。
+
+| 写し | 版の記載 | 元の gem | gem の道具 |
+| --- | --- | --- | --- |
+| `_plugins/cjk_index/` | そのフォルダの `README.md` | [cjk_index](https://github.com/nakamura196/cjk_index) | `script/vendor_jekyll.rb` |
+| `_plugins/static_iiif/` | そのフォルダの `README.md` | [static_iiif](https://github.com/nakamura196/static_iiif) | `script/vendor_jekyll.rb` |
+| `MUSEUM-THEME.md` に並べたテーマのファイル | `MUSEUM-THEME.md` | [cb-museum-theme](https://github.com/nakamura196/cb-museum-theme) | `script/vendor_copy.rb` |
+
+メニューの言語の切り替えは、このテンプレート自身の `_includes/museum-nav-extra.html` にあり、写しには含まれません。
+
 ---
 
 ## ライセンス
