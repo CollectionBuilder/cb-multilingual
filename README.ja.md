@@ -69,7 +69,7 @@
 1. **[cjk-search_cb-add-on](https://github.com/nakamura196/cjk-search_cb-add-on)**（[`cjk_index`](https://rubygems.org/gems/cjk_index) gem の Jekyll プラグインの写しを `_plugins/cjk_index/` に同梱）
    - ビルド時に `_data/config-search.csv` から日中韓の 2 文字 N-gram（bigram）索引を生成します。
    - 旧字・新字（`圖` / `図`）、ひらがな・カタカナ、繁体字・簡体字（`實錄` / `实录`、`variants: [ja, zh]`）を同一視して検索できます。
-2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)**（[`static_iiif`](https://github.com/nakamura196/static_iiif) gem）
+2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)**（[`static_iiif`](https://github.com/nakamura196/static_iiif) gem の写しを `_plugins/static_iiif/` に同梱）
    - メタデータ CSV からビルド時に IIIF Presentation 3 マニフェスト（`/iiif/3/<objectid>/manifest.json`）を生成し、`display_template: iiif` で Universal Viewer と Mirador ボタンを表示します。デモの `demo_001`（画像 1 枚）と `demo_018`（画像 2 枚）がこの表示です。ほかの表示を試すには CSV の `display_template` を書き換えます。
 3. **[museum-theme_cb-add-on](https://github.com/nakamura196/museum-theme_cb-add-on)**
    - `_data/theme.yml` の `theme-style`（`modern` か `museum`。ここでの既定は `museum`）と `color-mode-toggle: true`、一覧・検索のグリッド／リスト切替、任意のトップページ用レイアウト `home-museum` を備えています。

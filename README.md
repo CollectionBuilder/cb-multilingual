@@ -68,7 +68,7 @@ This template starts from upstream [CollectionBuilder/collectionbuilder-csv](htt
    - Overlapping 2-character (bigram) search index for Chinese, Japanese, and Korean text, built at Jekyll build time from `_data/config-search.csv`.
    - Matches old/new kanji (`圖` / `図`), hiragana/katakana, and Traditional/Simplified Chinese (`實錄` / `实录`) with `variants: [ja, zh]` in `_config.yml`.
    - `pages/search.md` (`layout: search-cjk`) and `pages/browse.md` (`layout: browse-cjk`) are wired up.
-2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)** ([`static_iiif`](https://github.com/nakamura196/static_iiif) gem)
+2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)** (a copy of the [`static_iiif`](https://github.com/nakamura196/static_iiif) gem, in `_plugins/static_iiif/`)
    - Generates IIIF Presentation 3 manifests (`/iiif/3/<objectid>/manifest.json`) at build time from your metadata CSV for single-image and compound items in `objects/`.
    - Includes the `iiif` item layout (`display_template: iiif`) with Universal Viewer and a Mirador button, plus `bundle exec rake generate_iiif` for static IIIF Image API level 0 tiles. The demo items `demo_001` (one image) and `demo_018` (two images) use this layout; change `display_template` in the CSV to try others.
 3. **[museum-theme_cb-add-on](https://github.com/nakamura196/museum-theme_cb-add-on)**
