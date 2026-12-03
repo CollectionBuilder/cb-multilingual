@@ -10,13 +10,27 @@
 # site domain, full URL to the production location of your collection
 url: https://nakamura196.github.io
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: /cb-cjk-template
+baseurl: /cb-multilingual
 # location of code, the full url to your github repository
-source-code: https://github.com/nakamura196/cb-cjk-template
+source-code: https://github.com/nakamura196/cb-multilingual
 
 ##########
 # SITE SETTINGS
 #
+# language of the interface: html lang attribute and the UI text file _data/locale/<lang>.yml
+# (en, ja, es, de included; see docs/localization.md to add another)
+lang: en
+# Optional: build the site in several interface languages, one build per language.
+# The first language is built at the site's root, the others at /<code>/,
+# with a language switch in the menu bar. Build them all with `bundle exec rake multilingual`
+# (`bundle exec jekyll build` / `serve` builds only the first). Settings for one
+# language only (e.g. a translated title) go in _config.<code>.yml.
+# Remove this list for a site in one language.
+languages:
+  - code: en
+    label: English
+  - code: ja
+    label: 日本語
 # title of site appears in banner
 title: CollectionBuilder CSV
 # tagline, a short phrase that will appear throughout the site in the top banner
@@ -73,7 +87,7 @@ organization-logo-nav: https://www.lib.uidaho.edu/collectionbuilder/cdil-white.p
 # provide a relative path in this repository or full url 
 lib-assets: /assets/lib
 # ignore stuff
-exclude: [docs/, Rakefile, rakelib/, README.md, LICENSE, CITATION.cff, CODE_OF_CONDUCT.md, CONTRIBUTING.md, SECURITY.md, AGENTS.md, CLAUDE.md, HUMANS.md]
+exclude: [docs/, Rakefile, rakelib/, README.md, README.ja.md, LICENSE, CITATION.cff, CODE_OF_CONDUCT.md, CONTRIBUTING.md, SECURITY.md, AGENTS.md, CLAUDE.md, HUMANS.md]
 # compress CSS output
 sass:
   style: compressed

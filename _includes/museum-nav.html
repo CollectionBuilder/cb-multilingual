@@ -1,3 +1,4 @@
+{%- assign t = site.data.locale[site.lang] -%}
 {% comment %}
 
     Museum theme: the menu bar (a copy of CB-CSV's "_includes/collection-nav.html" with the theme's changes).
@@ -15,7 +16,7 @@
 <nav class="navbar navbar-expand-{{ bp }} {{ site.data.theme.navbar-background | default: 'bg-black' }}"{% unless site.data.theme.color-mode-toggle %} data-bs-theme="{{ site.data.theme.navbar-color | default: 'dark' }}"{% endunless %}>
     <div class="container">
         {% if style == "modern" %}<a class="navbar-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#page-nav" aria-controls="page-nav" aria-expanded="false" aria-label="Toggle navigation">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#page-nav" aria-controls="page-nav" aria-expanded="false" aria-label="{{ t.toggle_navigation | default: "Toggle navigation" }}">
             <span class="navbar-toggler-icon"></span>
         </button>
 
@@ -43,6 +44,7 @@
             </ul>
             
             {% include nav-search-lunr.html %}
+            {% include lang-switch.html %}
             {% if site.data.theme.color-mode-toggle %}{% include color-mode-toggle.html %}{% endif %}
             
         </div>

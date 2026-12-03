@@ -1,10 +1,14 @@
-# cb-cjk-template
+# CB-multilingual
 
 [日本語 README (README.ja.md)](README.ja.md)
 
-A "Built On" [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv) template with **CJK Search**, **Static IIIF**, and **Museum Theme** pre-installed and ready to use out of the box.
+A "Built On" [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv) template for collections in more than one language:
 
-Instead of copying three add-on repositories and editing eight template files by hand, click **"Use this template"** once on GitHub and start adding your metadata CSV and images right away.
+- **Interface in any language**: every word the templates print comes from one file per language in `_data/locale/` (English, Japanese, Spanish and German included). Set `lang:` in `_config.yml`, or add a language by copying one file.
+- **Several languages at once**: list them under `languages:` in `_config.yml` and one repository publishes the site in each, with a language switch in the menu bar.
+- **CJK Search**, **Static IIIF** and **Museum Theme** pre-installed, for Chinese, Japanese and Korean collections and IIIF viewers.
+
+The demo is built in English (at the root) and Japanese (at `/ja/`). See [docs/localization.md](docs/localization.md).
 
 ---
 
@@ -37,7 +41,7 @@ Instead of copying three add-on repositories and editing eight template files by
      bundle install
      bundle exec jekyll s
      ```
-     Open `http://localhost:4000/`.
+     Open `http://localhost:4000/`. This builds the first language only; `bundle exec rake multilingual_serve` builds and serves every language (with `/ja/`).
    - **Optional IIIF level 0 zoom tiles** for large images in `objects/` (requires `vips`):
      ```sh
      bundle exec rake generate_iiif
@@ -48,6 +52,13 @@ Instead of copying three add-on repositories and editing eight template files by
      3. Commit and push to `main`. `.github/workflows/pages.yml` is already included and will build and deploy the site automatically.
 
 ---
+
+## Interface Languages
+
+- `_config.yml`: `lang: en` and the list `languages:` (English and Japanese in the demo). Remove `languages:` for a site in one language.
+- `_data/locale/<lang>.yml`: the interface text, one file per language. Keys missing from a file fall back to English.
+- `_config.ja.yml`, `pages/about.ja.md` and `config_labels` in `_data/locale/ja.yml`: the demo's Japanese title, About page and menu/field labels.
+- `bundle exec rake multilingual` builds every language (the GitHub Pages workflow runs it); `bundle exec rake multilingual_serve` previews them on http://localhost:4000/.
 
 ## What Is Pre-Installed
 
@@ -72,11 +83,7 @@ This template starts from upstream [CollectionBuilder/collectionbuilder-csv](htt
 
 ## Rebuilding from Upstream CB-CSV
 
-This repository is generated reproducibly from upstream `CollectionBuilder/collectionbuilder-csv` using [`scripts/build-template.zsh`](https://github.com/nakamura196/cb-ja-demo/blob/main/scripts/build-template.zsh) in `cb-ja-demo`:
-
-```zsh
-zsh ../cb-ja-demo/scripts/build-template.zsh --in-place --variants=ja,zh
-```
+This repository starts from [cb-cjk-template](https://github.com/nakamura196/cb-cjk-template), which is generated from upstream `CollectionBuilder/collectionbuilder-csv` by [`scripts/build-template.zsh`](https://github.com/nakamura196/cb-ja-demo/blob/main/scripts/build-template.zsh) in `cb-ja-demo`. The interface text is then moved into `_data/locale/` by `_tools/i18n_apply.py`, which can be run again after merging a newer upstream version (it skips text already replaced).
 
 ## License
 

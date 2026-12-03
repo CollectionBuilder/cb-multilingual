@@ -1,0 +1,22 @@
+{%- comment -%}
+    Links to the same page in the site's other interface languages
+    (`languages:` in _config.yml; each language is a separate build, see docs/localization.md).
+    l.baseurl is filled in by _plugins/cb_multilingual.rb.
+{%- endcomment -%}
+{%- if site.languages.size > 1 -%}
+{%- assign t = site.data.locale[site.lang] -%}
+<ul class="navbar-nav lang-switch ms-lg-3" aria-label="{{ t.language | default: "Language" }}">
+    {%- for l in site.languages -%}{%- unless l.code == site.lang %}
+    <li class="nav-item"><a class="nav-link" href="{{ site.url }}{{ l.baseurl }}{{ page.url }}" hreflang="{{ l.code }}" lang="{{ l.code }}">{{ l.label }}</a></li>
+    {%- endunless -%}{%- endfor %}
+</ul>
+<script>
+    /* keep the search query (?q=) and browse filter (#...) when switching language;
+       read them on click, since browse filters change the hash after the page loads */
+    document.querySelectorAll('.lang-switch a').forEach(function (a) {
+        a.addEventListener('click', function () {
+            a.href = a.href.split(/[?#]/)[0] + location.search + location.hash;
+        });
+    });
+</script>
+{%- endif -%}

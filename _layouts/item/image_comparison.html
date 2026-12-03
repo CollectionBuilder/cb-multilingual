@@ -15,6 +15,7 @@ comparison-label-field: date
 # comparison-ratio: Bootstrap ratio for the comparison area when using "slider" display, "21x9", "16x9", "4x3", or "1x1"
 comparison-ratio: 16x9
 ---
+{%- assign t = site.data.locale[site.lang] -%}
 {% assign children = site.data[site.metadata] | where_exp: 'item','item.parentid == page.objectid' %}
 {%- assign child1 = children[0] -%}
 {%- assign child2 = children[1] -%}
@@ -28,7 +29,7 @@ comparison-ratio: 16x9
 
 <div class="mb-4">
     {% if children.size < 2 %}
-    <div class="alert alert-warning">Image comparison items require two child image items.</div>
+    <div class="alert alert-warning">{{ t.comparison_needs_two | default: "Image comparison items require two child image items." }}</div>
     {% elsif layout.comparison-display == "side-by-side" %}
     <div class="card card-body">
         <div class="row g-3 text-center">
@@ -42,7 +43,7 @@ comparison-ratio: 16x9
             {% endfor %}
         </div>
         <div class="text-center mt-1">
-            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#comparisonModal">Compare Images</button>
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#comparisonModal">{{ t.compare_images | default: "Compare Images" }}</button>
         </div>
     </div>
     
@@ -51,7 +52,7 @@ comparison-ratio: 16x9
             <div class="modal-content">
                 <div class="modal-header">
                     <h1 class="modal-title fs-5" id="comparisonModalLabel">{{ page.title }}</h1>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="{{ t.close | default: "Close" }}"></button>
                 </div>
                 <div class="modal-body">
                     {% include feature/image-comparison.html img1=child1.objectid img2=child2.objectid label1=label1 label2=label2 type=layout.comparison-type start=comparison_start height="100%" caption=false %}

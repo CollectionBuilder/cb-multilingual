@@ -1,3 +1,4 @@
+{%- assign t = site.data.locale[site.lang] -%}
 {% comment %}
 
     Show a IIIF manifest in Universal Viewer (https://github.com/UniversalViewer/universalviewer),
@@ -42,10 +43,10 @@
     <div class="uv" id="{{ uv_id }}" style="width: 100%; height: {{ include.height | default: '668' }}px;"></div>
     {%- unless include.buttons == "false" %}
     <div class="d-flex flex-wrap gap-2 justify-content-center my-3">
-        <a class="btn btn-outline-dark" href="{{ iiif_manifest_url }}" target="_blank" rel="noopener">IIIF Manifest</a>
+        <a class="btn btn-outline-dark" href="{{ iiif_manifest_url }}" target="_blank" rel="noopener">{{ t.iiif_manifest | default: "IIIF Manifest" }}</a>
         {%- assign iiif_absolute = iiif_manifest_url | absolute_url -%}
         {%- if iiif_absolute contains "://" %}
-        <a class="btn btn-outline-dark" href="https://projectmirador.org/embed/?iiif-content={{ iiif_absolute | url_encode }}" target="_blank" rel="noopener">Open in Mirador</a>
+        <a class="btn btn-outline-dark" href="https://projectmirador.org/embed/?iiif-content={{ iiif_absolute | url_encode }}" target="_blank" rel="noopener">{{ t.open_in_mirador | default: "Open in Mirador" }}</a>
         {%- endif %}
     </div>
     {%- endunless %}
