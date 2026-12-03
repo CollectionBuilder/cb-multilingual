@@ -24,16 +24,7 @@
 2. **データを置く（ウォークスルーの 0-2 節と同じ）**
    - `_data/` にメタデータの CSV を置き、`_config.yml` の `metadata:` にファイル名（拡張子なし）を書きます。
    - 手元に画像がある場合は `objects/`（と `objects/small/`、`objects/thumbs/`）に置き、`_data/theme.yml` の `featured-image:` を設定します。
-   - [cb-ja-demo](https://github.com/nakamura196/cb-ja-demo) のサンプルデータ（60 資料・69 行）で試す場合:
-     ```sh
-     git clone https://github.com/nakamura196/cb-ja-demo.git ../cb-ja-demo
-     cp ../cb-ja-demo/_data/utokyo-agri.csv _data/
-     cp ../cb-ja-demo/_data/config-*.csv _data/
-     cp ../cb-ja-demo/objects/local_*.jpg objects/
-     cp ../cb-ja-demo/objects/small/local_* objects/small/
-     cp ../cb-ja-demo/objects/thumbs/local_* objects/thumbs/
-     ```
-     あわせて `_config.yml` の `metadata: utokyo-agri`、`_data/theme.yml` の `featured-image: local_chokanzu` に書き換えます。
+- 日本語・中国語・韓国語の資料で試す場合は、同梱の試験用の資料（東京大学の 30 資料。英語の題名と、原文の題名を持つ）を使います。`_config.yml` を `metadata: cjk-test-metadata`、`_data/theme.yml` の `featured-image:` を `agri_d9115c2c` にします。試す検索語は [docs/cjk_test_collection.md](docs/cjk_test_collection.md) にあります。
 
 3. **手元で動かす・GitHub Pages で公開する**
    - **手元で確認する**（Ruby 3.1 以上）:
@@ -89,7 +80,7 @@
 | `_plugins/static_iiif/` | そのフォルダの `README.md` | [static_iiif](https://github.com/nakamura196/static_iiif) | `script/vendor_jekyll.rb` |
 | `MUSEUM-THEME.md` に並べたテーマのファイル | `MUSEUM-THEME.md` | [cb-museum-theme](https://github.com/nakamura196/cb-museum-theme) | `script/vendor_copy.rb` |
 
-メニューの言語の切り替えは、このテンプレート自身の `_includes/museum-nav-extra.html` にあり、写しには含まれません。
+メニューの言語の切り替えは、このテンプレート自身の `_includes/museum-nav-extra.html` にあり、写しには含まれません。プルリクエストのたびに、`copies` のワークフロー（`.github/workflows/copies.yml`）が、それぞれの写しが記載の版と同じかを確かめます。
 
 ---
 

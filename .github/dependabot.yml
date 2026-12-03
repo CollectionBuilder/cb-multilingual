@@ -5,8 +5,6 @@ updates:
     schedule:
       interval: "weekly"
     # Supply-chain guard: skip versions published in the last few days.
+    # (github-actions takes default-days only; semver-*-days make the whole file invalid.)
     cooldown:
       default-days: 5
-      semver-major-days: 30
-      semver-minor-days: 7
-      semver-patch-days: 3
