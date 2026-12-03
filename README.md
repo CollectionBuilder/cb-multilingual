@@ -79,6 +79,18 @@ This template starts from upstream [CollectionBuilder/collectionbuilder-csv](htt
    - `<meta name="referrer" content="no-referrer">` in development mode (`jekyll s`) avoids 403 errors from external IIIF servers that reject `http://localhost` referrers.
    - `.github/workflows/pages.yml` with commit-SHA-pinned GitHub Actions and `JEKYLL_ENV: production`.
 
+### Copied Files: Fix Them Upstream
+
+Three folders are copies of gems, so they work without the gems in the `Gemfile`. Do not edit them here; send fixes (issue or pull request) to the gem, which is then copied again with its own script (`--check` tells whether a copy matches):
+
+| Copy | Version listed in | Source of truth | Script in the gem |
+| --- | --- | --- | --- |
+| `_plugins/cjk_index/` | its `README.md` | [cjk_index](https://github.com/nakamura196/cjk_index) | `script/vendor_jekyll.rb` |
+| `_plugins/static_iiif/` | its `README.md` | [static_iiif](https://github.com/nakamura196/static_iiif) | `script/vendor_jekyll.rb` |
+| theme files listed in `MUSEUM-THEME.md` | `MUSEUM-THEME.md` | [cb-museum-theme](https://github.com/nakamura196/cb-museum-theme) | `script/vendor_copy.rb` |
+
+The language switch in the menu is this template's own `_includes/museum-nav-extra.html`, not part of the copy.
+
 ---
 
 ## Rebuilding from Upstream CB-CSV
