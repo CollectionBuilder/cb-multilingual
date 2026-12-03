@@ -24,16 +24,7 @@ The demo is built in English (at the root) and Japanese (at `/ja/`). See [docs/l
 2. **Add your collection data**
    - Put your metadata CSV in `_data/` and set `metadata:` in `_config.yml`.
    - Put local images (if any) in `objects/` (`objects/small/`, `objects/thumbs/`) and set `featured-image:` in `_data/theme.yml`.
-   - To try with the 60-item Japanese/Chinese/Korean sample dataset from [cb-ja-demo](https://github.com/nakamura196/cb-ja-demo):
-     ```sh
-     git clone https://github.com/nakamura196/cb-ja-demo.git ../cb-ja-demo
-     cp ../cb-ja-demo/_data/utokyo-agri.csv _data/
-     cp ../cb-ja-demo/_data/config-*.csv _data/
-     cp ../cb-ja-demo/objects/local_*.jpg objects/
-     cp ../cb-ja-demo/objects/small/local_* objects/small/
-     cp ../cb-ja-demo/objects/thumbs/local_* objects/thumbs/
-     ```
-     Then set `metadata: utokyo-agri` in `_config.yml` and `featured-image: local_chokanzu` in `_data/theme.yml`.
+- To try the template with Japanese, Chinese and Korean items, use the test collection that comes with it (30 items from the University of Tokyo, with English titles and the original-script titles): set `metadata: cjk-test-metadata` in `_config.yml` and `featured-image: agri_d9115c2c` in `_data/theme.yml`. See [docs/cjk_test_collection.md](docs/cjk_test_collection.md) for the searches to try.
 
 3. **Preview locally or publish on GitHub Pages**
    - **Local preview** (requires Ruby 3.1+):
@@ -89,7 +80,7 @@ Three folders are copies of gems, so they work without the gems in the `Gemfile`
 | `_plugins/static_iiif/` | its `README.md` | [static_iiif](https://github.com/nakamura196/static_iiif) | `script/vendor_jekyll.rb` |
 | theme files listed in `MUSEUM-THEME.md` | `MUSEUM-THEME.md` | [cb-museum-theme](https://github.com/nakamura196/cb-museum-theme) | `script/vendor_copy.rb` |
 
-The language switch in the menu is this template's own `_includes/museum-nav-extra.html`, not part of the copy.
+The language switch in the menu is this template's own `_includes/museum-nav-extra.html`, not part of the copy. The `copies` workflow (`.github/workflows/copies.yml`) checks on every pull request that each copy still matches the version it lists.
 
 ---
 
