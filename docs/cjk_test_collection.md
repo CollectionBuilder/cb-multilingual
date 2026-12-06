@@ -17,9 +17,13 @@ for search.
 
 ## Use it
 
-1. In `_config.yml`, set `metadata: cjk-test-metadata`.
-2. In `_data/theme.yml`, set `featured-image` to an item in this collection, for example `agri_d9115c2c`.
-3. Build as usual (`rake multilingual`, or `rake multilingual_serve`).
+The template's demo uses this collection: `_config.yml` has
+`metadata: cjk-test-metadata`, and `featured-image` in `_data/theme.yml` is an
+item in it (`agri_627f6b5d`). Build as usual (`rake multilingual`, or
+`rake multilingual_serve`).
+
+To build the CollectionBuilder-CSV demo (University of Idaho) instead, set
+`metadata: demo-compoundobjects-metadata` and `featured-image: demo_033`.
 
 Most items load their images from the University of Tokyo IIIF server, so the
 viewer can take a few seconds to show the first image.

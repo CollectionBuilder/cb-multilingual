@@ -24,7 +24,7 @@
 2. **データを置く（ウォークスルーの 0-2 節と同じ）**
    - `_data/` にメタデータの CSV を置き、`_config.yml` の `metadata:` にファイル名（拡張子なし）を書きます。
    - 手元に画像がある場合は `objects/`（と `objects/small/`、`objects/thumbs/`）に置き、`_data/theme.yml` の `featured-image:` を設定します。
-- 日本語・中国語・韓国語の資料で試す場合は、同梱の試験用の資料（東京大学の 30 資料。英語の題名と、原文の題名を持つ）を使います。`_config.yml` を `metadata: cjk-test-metadata`、`_data/theme.yml` の `featured-image:` を `agri_d9115c2c` にします。試す検索語は [docs/cjk_test_collection.md](docs/cjk_test_collection.md) にあります。
+- デモには、同梱の CJK の試験用の資料（東京大学の 30 資料。英語の題名と、原文の題名を持つ）を使っています。試す検索語は [docs/cjk_test_collection.md](docs/cjk_test_collection.md) にあります。CollectionBuilder-CSV のデモ（アイダホ大学）に戻す場合は、`_config.yml` を `metadata: demo-compoundobjects-metadata`、`_data/theme.yml` の `featured-image:` を `demo_033` にします。
 
 3. **手元で動かす・GitHub Pages で公開する**
    - **手元で確認する**（Ruby 3.1 以上）:

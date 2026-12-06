@@ -1,4 +1,5 @@
 # Settings for the Japanese build only (lang: ja, at /ja/), merged over _config.yml
 # by `bundle exec rake multilingual`. Keep only the keys that differ.
+title: CB-multilingual デモ
 tagline: 静的なウェブ技術で作るデジタルコレクション
 description: "CollectionBuilder-CSV は、静的なウェブ技術でデジタルコレクションの展示を作るためのテンプレートです。"
