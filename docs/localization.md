@@ -2,8 +2,9 @@
 
 Every word the templates print around your collection (button labels, headings,
 placeholders, screen-reader text) comes from one file per language in
-`_data/locale/`. English (`en.yml`), Japanese (`ja.yml`), Spanish (`es.yml`) and
-German (`de.yml`) are included.
+`_data/locale/`. English (`en.yml`), Japanese (`ja.yml`), Simplified Chinese
+(`zh-Hans.yml`), Traditional Chinese (`zh-Hant.yml`), Korean (`ko.yml`), Spanish
+(`es.yml`) and German (`de.yml`) are included.
 
 ## Use another language
 
@@ -97,6 +98,9 @@ config labels), `rakelib/multilingual.rake` (the builds), `_includes/lang-switch
 ## Status of the included translations
 
 - `ja.yml`: all keys.
+- `zh-Hans.yml`, `zh-Hant.yml`, `ko.yml`: all keys, including `config_labels` for
+  the demo data. `zh-Hant.yml` follows usage in Taiwan (詮釋資料 for metadata).
+  Corrections from native speakers are welcome.
 - `es.yml`, `de.yml`: moved from [CB-Translate](https://github.com/CollectionBuilder/cb-translate)
   with `_tools/migrate_cb_translate.py`. Text added to CollectionBuilder-CSV after
   CB-Translate's last update has no Spanish or German yet and shows in English

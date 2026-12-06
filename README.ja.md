@@ -4,7 +4,7 @@
 
 複数の言語で公開するコレクションのための [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv) の「Built On」テンプレートです。
 
-- **画面の言語を選べる**: 画面の文言は、言語ごとに 1 つのファイル（`_data/locale/`）から読みます。英語・日本語・スペイン語・ドイツ語が入っています。`_config.yml` の `lang:` で選び、ファイルを 1 つ写せば言語を足せます。
+- **画面の言語を選べる**: 画面の文言は、言語ごとに 1 つのファイル（`_data/locale/`）から読みます。英語・日本語・中国語（簡体字・繁体字）・韓国語・スペイン語・ドイツ語が入っています。`_config.yml` の `lang:` で選び、ファイルを 1 つ写せば言語を足せます。
 - **複数の言語を同時に作る**: `_config.yml` の `languages:` に並べると、1 つのリポジトリから言語ごとのサイトを作り、メニューに切り替えのリンクを出します。
 - **CJK Search（日中韓検索）・Static IIIF・Museum Theme** を組み込み済みです。
 

@@ -21,7 +21,7 @@ skip_to_content: "本文へ移動"
 technical: "技術情報"
 technical_credits: "技術情報（CollectionBuilder）"
 toc_title: "目次"
-toggle_navigation: "メニューを開く"
+toggle_navigation: "メニューを開閉する"
 up_arrow: "上向きの矢印"
 visit_banner_record: "背景画像の資料を見る"
 
@@ -98,7 +98,7 @@ view_full_record: "詳しく見る"
 # Search page
 # ============================================================
 results_found: "%n 件見つかりました"
-search_help_intro: "検索語の後ろに次の書き方を足すと、結果を絞り込めます。"
+search_help_intro: "検索欄で次の書き方を使うと、結果を絞り込めます。"
 search_op_boost: "重み付け：語の後ろに <code>^</code> と数字を付けると、その語を重視します。例：<code>foo^10</code>。複数の語のうち、特に大事な語があるときに使います。"
 search_op_field: "項目を指定する：項目名、コロン、検索語の順に書きます。例：<code>title:foo</code>、<code>date:1911</code>、<code>subject:tree</code>。この目録で使える項目は "
 search_op_field_end: "。"
@@ -135,7 +135,7 @@ previous: "&laquo; 前の資料"
 previous_item: "前の資料"
 rights: "利用条件"
 rights_label: "利用条件"
-rights_standardized: "ライセンス"
+rights_standardized: "標準化された権利表示"
 view_on_full_map: "大きな地図で見る"
 view_on_map: "地図で見る"
 view_on_timeline: "年表で見る"
@@ -285,6 +285,11 @@ config_labels:
     language: 言語
   config-browse:
     date: { display_name: 日付, sort_name: 作成日 }
+    creator: { display_name: 作成者 }
+    location: { facet_name: 描かれた場所 }
+    identifier: { sort_name: 識別子, facet_name: 識別子 }
+    description: { facet_name: 解説 }
+    subject: { facet_name: 主題 }
   config-table:
     title: 題名
     date: 日付
