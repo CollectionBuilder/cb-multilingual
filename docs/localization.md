@@ -51,6 +51,12 @@ language: one build per language, each with a language switch in the menu bar.
        label: 日本語
    ```
 
+   `label` is the language's name in that language: the switch in the menu bar
+   (`_includes/lang-switch.html`) shows the current one beside a globe icon and
+   lists all of them in a dropdown, so the bar keeps one row however many
+   languages you add. It keeps the search query and the browse filter when the
+   reader switches.
+
 2. Build them all:
 
    ```sh
