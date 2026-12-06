@@ -4,6 +4,7 @@ title_original,Original Title,,,,
 alternative,Alternative Title,,,DCTERMS.alternative,alternativeHeadline
 creator,Creator,,,DCTERMS.creator,creator
 date,Date Created,,,DCTERMS.date,dateCreated
+date_original,Original Date,,,,
 description,Description,,,DCTERMS.description,description
 description_original,Original Description,,,,
 subject,Subjects,true,,DCTERMS.subject,keywords

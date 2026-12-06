@@ -271,6 +271,7 @@ config_labels:
     alternative: 別の題名
     creator: 作成者
     date: 作成日
+    date_original: 原文の年月
     description: 解説
     description_original: 原文の解説
     subject: 主題

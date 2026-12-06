@@ -271,6 +271,7 @@ config_labels:
     alternative: 다른 제목
     creator: 작성자
     date: 작성일
+    date_original: 원문의 연대
     description: 설명
     description_original: 원문 설명
     subject: 주제

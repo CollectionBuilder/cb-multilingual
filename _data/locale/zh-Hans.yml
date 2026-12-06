@@ -271,6 +271,7 @@ config_labels:
     alternative: 其他题名
     creator: 创建者
     date: 创建日期
+    date_original: 原文年代
     description: 说明
     description_original: 原文说明
     subject: 主题
