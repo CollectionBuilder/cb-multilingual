@@ -61,7 +61,7 @@ This template starts from upstream [CollectionBuilder/collectionbuilder-csv](htt
    - `pages/search.md` (`layout: search-cjk`) and `pages/browse.md` (`layout: browse-cjk`) are wired up.
 2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)** (a copy of the [`static_iiif`](https://github.com/nakamura196/static_iiif) gem, in `_plugins/static_iiif/`)
    - Generates IIIF Presentation 3 manifests (`/iiif/3/<objectid>/manifest.json`) at build time from your metadata CSV for single-image and compound items in `objects/`.
-   - Includes the `iiif` item layout (`display_template: iiif`) with Universal Viewer and a Mirador button, plus `bundle exec rake generate_iiif` for static IIIF Image API level 0 tiles. The demo items `demo_001` (one image) and `demo_018` (two images) use this layout; change `display_template` in the CSV to try others.
+   - Includes the `iiif` item layout (`display_template: iiif`) with Universal Viewer and a Mirador button, plus `bundle exec rake generate_iiif` for static IIIF Image API level 0 tiles. In the demo, `local_chokanzu` (one image) and `local_gunpo09` (nine images) use this layout with manifests made at build time; the other `iiif` items read their manifests from an external IIIF server. Change `display_template` in the CSV to try others.
 3. **[museum-theme_cb-add-on](https://github.com/nakamura196/museum-theme_cb-add-on)**
    - A modern look (white and navy, the site name, menu and search on one row), with a light/dark mode toggle (`color-mode-toggle: true`), a Browse/Search grid/list view toggle, and an optional `home-museum` home page layout.
 4. **Pre-configured CB-CSV conveniences**
