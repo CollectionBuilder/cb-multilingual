@@ -6,12 +6,20 @@
 
     The search index is built when the site is built, by the cjk_index plugin
     (assets/cjk-index/search.json, from the fields marked index=true in _data/config-search.csv).
-    The results are shown the same way as js/lunr-js.html, with the matched text marked.
+    The results are shown the same way as js/lunr-js.html, with the matched text marked,
+    and with each item's thumbnail (image_thumb), or an icon for its format when it has none.
+    The result markup (search-result, search-thumb, search-text) is the one cb-museum-theme styles;
+    with the stock theme the thumbnail sits above the text.
 
     Needs: the cjk_index plugin in _plugins/cjk_index/.
 
 {% endcomment %}
 {%- assign fields = site.data.config-search -%}
+<style>
+/* thumbnail size when the theme does not style search results; :where() keeps these rules weaker than any theme's */
+:where(#searchResults .search-thumb) { display: block; width: 150px; margin-bottom: 0.5rem; }
+:where(#searchResults .search-thumb img) { max-width: 100%; height: auto; }
+</style>
 <script src="{{ '/assets/cjk-index/cjk-index.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/lunr-store.js' | relative_url }}"></script>
 <script>
@@ -19,6 +27,32 @@
 /* cjk_index returns the store "id" of each result; find its position in the store */
 var storePosition = {};
 store.forEach(function (s, i) { storePosition[s.id] = i; });
+/* thumbnail or format of each item, by store id (the same items as assets/js/lunr-store.js) */
+{% if site.data.theme.search-child-objects == true -%}
+{%- assign thumb_items = site.data[site.metadata] | where_exp: 'item','item.objectid' -%}
+{%- else -%}
+{%- assign thumb_items = site.data[site.metadata] | where_exp: 'item','item.objectid and item.parentid == nil' -%}
+{%- endif -%}
+var thumbs = {
+{%- for item in thumb_items -%}
+{%- if item.parentid -%}{%- assign thumb_id = item.parentid | append: '.html#' | append: item.objectid -%}{%- else -%}{%- assign thumb_id = item.objectid | append: '.html' -%}{%- endif %}
+    {{ thumb_id | jsonify }}: { {% if item.image_thumb %}"img": {{ item.image_thumb | relative_url | jsonify }}, {% endif %}"template": {{ item.display_template | default: "" | jsonify }}, "format": {{ item.format | default: "" | jsonify }} }{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+};
+{% include helpers/get-icon.js %}
+
+/* thumbnail (or format icon) linking to the item; hidden from screen readers, as the title links there too */
+function thumb_html (id) {
+    var t = thumbs[id];
+    if (!t) { return ""; }
+    var href = {{ "/items/" | relative_url | jsonify }} + id;
+    if (t.img) {
+        return '<a class="search-thumb" href="' + href + '" tabindex="-1" aria-hidden="true"><img class="lazyload" src="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 3 2\'%3E%3C/svg%3E" data-src="' + t.img + '" alt=""></a>';
+    }
+    var icon = getIcon(t.template, t.format, "thumb");
+    return icon ? '<a class="search-thumb d-flex align-items-center justify-content-center" href="' + href + '" tabindex="-1" aria-hidden="true">' + icon + '</a>' : "";
+}
+
 var cjkIndex = CJKIndex.load({{ '/assets/cjk-index/search.json' | relative_url | jsonify }});
 
 /* search function (same name as in js/lunr-js.html, used by the search form) */
@@ -43,12 +77,14 @@ function show_results (results, query) {
         var ref = results[item].ref;
         if (ref === undefined) { continue; }
         var searchitem =
-            '<li class="border-bottom mb-3">'+
+            '<li class="border-bottom mb-3 search-result">'+
+            thumb_html(store[ref].id) +
+            '<div class="search-text">' +
             {% assign display = fields | where: 'display','true' %}{% for d in display %}{% if forloop.first %}
             '<h4><a href="{{ "/items/" | relative_url }}' + store[ref].id + '">' + hl(store[ref][{{ fields[0].field | jsonify }}], query)  + '</a></h4>' +
             '<p class="ms-3">';{% else %}
             if(store[ref][{{ d.field | jsonify }}]) { searchitem += hl(store[ref][{{ d.field | jsonify }}], query) + '<br> '; }{% endif %}{% endfor %}
-        searchitem += '</p></li>';
+        searchitem += '</p></div></li>';
         newresults += searchitem;
     }
     var resultslist = `<h3 class="border-bottom mb-3 h5"><small>${ {{ t.results_found | default: "%n Results found" | jsonify }}.replace("%n", results.length) }</small></h3>
