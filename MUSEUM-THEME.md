@@ -1,7 +1,7 @@
-# cb-museum-theme 0.1.5 (copied files)
+# cb-museum-theme 0.2.0 (copied files)
 
 The files listed below are a copy of the
-[cb-museum-theme](https://github.com/nakamura196/cb-museum-theme) gem, version 0.1.5.
+[cb-museum-theme](https://github.com/nakamura196/cb-museum-theme) gem, version 0.2.0.
 They let this site use the theme without the gem in its `Gemfile`.
 
 Do not edit these files here. Send fixes to cb-museum-theme (issue or pull request),

@@ -1,12 +1,11 @@
 {%- assign t = site.data.locale[site.lang] -%}
 {%- comment -%}
-    Theme look (`data-style` on <html>), page language (`lang` on <html> when site.lang is set),
+    Theme look (`data-style="modern"` on <html>, which the styles key on), page language (`lang` on <html> when site.lang is set),
     Light / dark colour mode (Bootstrap 5.3 `data-bs-theme` on <html>),
     Grid / List view mode (`data-view` on <html>), and thumbnail fit (`data-thumb-fit`).
     Runs before the stylesheets so a dark page never flashes white
     and browse/search pages render in the visitor's chosen layout immediately.
     Configured in _data/theme.yml:
-      theme-style:       modern | museum (default: modern)
       color-mode-toggle: true | false
       view-mode-toggle:  true | false   (default: true)
       default-view:      grid | list    (default: grid)
@@ -15,7 +14,7 @@
 <script>
 (function () {
     var root = document.documentElement;
-    root.setAttribute("data-style", {{ site.data.theme.theme-style | default: "modern" | jsonify }});
+    root.setAttribute("data-style", "modern");
     {% if site.lang %}root.setAttribute("lang", {{ site.lang | jsonify }});{% endif %}
     {% if site.data.theme.color-mode-toggle %}
     var key = "cb-color-mode", query = window.matchMedia("(prefers-color-scheme: dark)");

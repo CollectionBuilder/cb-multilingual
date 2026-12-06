@@ -132,5 +132,4 @@ font-cdn: # add font stylesheet, e.g. <link href="https://fonts.googleapis.com/c
 #   icon-back-to-top: arrow-up-square
 
 # Museum Theme (museum-theme_cb-add-on)
-theme-style: museum
 color-mode-toggle: true

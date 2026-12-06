@@ -2,21 +2,19 @@
 
     Museum theme: the menu bar (a copy of CB-CSV's "_includes/collection-nav.html" with the theme's changes).
 
-    Used by "_includes/museum-header.html" in both looks, so CB-CSV's own collection-nav.html stays as it is.
+    Used by "_includes/museum-header.html", so CB-CSV's own collection-nav.html stays as it is.
     The menu items still come from "_data/config-nav.csv", and navbar-background / navbar-color from "_data/theme.yml".
     Changes from collection-nav.html:
-    - modern look: the site name sits at the left of the bar, and the menu folds into the button below 1200px (xl) instead of 992px (lg)
+    - the site name sits at the left of the bar, and the menu folds into the button below 1200px (xl) instead of 992px (lg)
     - color-mode-toggle: true: the light/dark switch sits after the search box, and the fixed data-bs-theme is left off (otherwise the bar stays light in dark mode)
     - museum-nav-extra.html: an empty slot after the search box. A site puts its own items there (for example a language switch) by adding a file of the same name to its _includes, without copying this menu
     - the menu button's aria-label comes from _data/locale/<site.lang>.yml (toggle_navigation) when the site has one, as in CB-multilingual; otherwise it stays "Toggle navigation"
     - the organization logo beside the menu button on small screens (organization-logo-nav) is left out: CB-CSV's bar is black and the logo is usually white, so it cannot be seen on the theme's light bar. The logo stays in the banner and footer
 
 {%- endcomment -%}
-{%- assign style = site.data.theme.theme-style | default: "modern" -%}
-{%- if style == "modern" %}{% assign bp = "xl" %}{% else %}{% assign bp = "lg" %}{% endif -%}
-<nav class="navbar navbar-expand-{{ bp }} {{ site.data.theme.navbar-background | default: 'bg-black' }}"{% unless site.data.theme.color-mode-toggle %} data-bs-theme="{{ site.data.theme.navbar-color | default: 'dark' }}"{% endunless %}>
+<nav class="navbar navbar-expand-xl {{ site.data.theme.navbar-background | default: 'bg-black' }}"{% unless site.data.theme.color-mode-toggle %} data-bs-theme="{{ site.data.theme.navbar-color | default: 'dark' }}"{% endunless %}>
     <div class="container">
-        {% if style == "modern" %}<a class="navbar-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
+        <a class="navbar-brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#page-nav" aria-controls="page-nav" aria-expanded="false" aria-label="{{ site.data.locale[site.lang].toggle_navigation | default: 'Toggle navigation' }}">
             <span class="navbar-toggler-icon"></span>
         </button>

@@ -4,13 +4,14 @@
     Loaded after _museum.scss and works through the same --museum-* variables,
     so every component styled there follows the palette chosen here.
 
-    - `theme-style: modern` in _data/theme.yml (<html data-style="modern">):
+    - <html data-style="modern"> (always set by _includes/head/color-mode.html):
       white and navy, sans-serif bold headings, the site name, menu, search and
       switches on one row, wider pages, thumbnails on rounded grey tiles.
-      `theme-style: museum` keeps the warm paper look with the title banner.
+      The theme has this one look since 0.2.0; the warm paper rules in
+      _museum.scss are the base it overrides.
     - `color-mode-toggle: true`: <html data-bs-theme="dark"> (set by
-      _includes/head/color-mode.html) switches either style to its dark palette.
-    - Item pages (both styles): the viewer fills the window height.
+      _includes/head/color-mode.html) switches to the dark palette.
+    - Item pages: the viewer fills the window height.
 */
 
 /* ========== modern palette ========== */
