@@ -4,7 +4,7 @@
 
 A "Built On" [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv) template for collections in more than one language:
 
-- **Interface in any language**: every word the templates print comes from one file per language in `_data/locale/` (English, Japanese, Spanish and German included). Set `lang:` in `_config.yml`, or add a language by copying one file.
+- **Interface in any language**: every word the templates print comes from one file per language in `_data/locale/` (English, Japanese, Simplified Chinese, Traditional Chinese, Korean, Spanish and German included). Set `lang:` in `_config.yml`, or add a language by copying one file.
 - **Several languages at once**: list them under `languages:` in `_config.yml` and one repository publishes the site in each, with a language switch in the menu bar.
 - **CJK Search**, **Static IIIF** and **Museum Theme** pre-installed, for Chinese, Japanese and Korean collections and IIIF viewers.
 

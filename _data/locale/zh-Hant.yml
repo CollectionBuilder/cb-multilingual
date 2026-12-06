@@ -1,0 +1,298 @@
+# 繁體中文介面文字 (Traditional Chinese interface text)
+# Copy of en.yml with the values translated. Keys left out fall back to English.
+# Wording follows usage in Taiwan (for example 詮釋資料 for metadata).
+
+
+# ============================================================
+# Site-wide: header, navigation, footer, credits
+# ============================================================
+back_to_top: "回到頂端"
+back_to_top_hidden: "回到頂端"
+built_with: "建置工具"
+close: "關閉"
+credits_p1: "本數位典藏使用開源框架 <a href=\"https://collectionbuilder.github.io/\">CollectionBuilder</a> 建置。CollectionBuilder 由愛達荷大學圖書館的館員依循 <a href=\"https://lib-static.github.io\">Lib-Static</a> 的理念開發，用於建置數位典藏與展覽網站。"
+credits_p2: "本計畫使用 <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a> 範本與靜態網站產生器 <a href=\"https://jekyllrb.com/\">Jekyll</a>，以詮釋資料為基礎建置瀏覽典藏內容的介面。"
+featured_image: "精選圖片"
+last_updated: "最後更新"
+open_navigation: "開啟選單"
+org_home_suffix: "首頁"
+search: "搜尋"
+search_collection_items: "搜尋典藏項目"
+skip_to_content: "跳到主要內容"
+technical: "技術資訊"
+technical_credits: "技術資訊（CollectionBuilder）"
+toc_title: "目次"
+toggle_navigation: "開啟選單"
+up_arrow: "向上箭頭"
+visit_banner_record: "查看背景圖片的項目"
+
+# ============================================================
+# Home page
+# ============================================================
+carousel_next: "下一張"
+carousel_prev: "上一張"
+collection_as_data: "典藏資料"
+collection_as_data_desc: "以多種便於再利用的格式下載本典藏的詮釋資料。"
+content: "內容"
+description: "說明"
+dli_facets_json: "分面 JSON"
+dli_geodata_json: "地理資料 JSON"
+dli_locations_csv: "地點 CSV"
+dli_locations_json: "地點 JSON"
+dli_metadata_csv: "詮釋資料 CSV"
+dli_metadata_json: "詮釋資料 JSON"
+dli_subjects_csv: "主題 CSV"
+dli_subjects_json: "主題 JSON"
+dli_timeline_json: "時間軸 JSON"
+learn_more: "了解更多 &raquo;"
+locations: "地點"
+other: "其他"
+sample_items: "項目範例"
+slide: "投影片"
+source_code: "原始碼"
+time_span: "時間範圍"
+to: "至"
+top_subjects: "主要主題"
+total_items: "項目總數"
+view_item: "查看項目"
+view_table: "查看表格"
+view_timeline: "查看時間軸"
+
+# ============================================================
+# Browse page (including the advanced search window)
+# ============================================================
+add_another_field: "新增條件"
+add_field: "新增條件"
+advanced_search: "進階搜尋…"
+advanced_search_title: "進階搜尋"
+advanced_short: "進階"
+advanced_short_suffix: "搜尋"
+all_fields: "所有欄位"
+boolean_option: "條件的組合方式"
+content_type: "內容類型"
+date_from: "%s 以後"
+date_range: "%s 至 %e"
+date_until: "%e 以前"
+end_date: "結束年份"
+enter_search_term: "輸入關鍵字"
+filter_items: "篩選項目"
+filter_options: "篩選欄位"
+filter_placeholder: "輸入篩選字詞"
+link_to: "連結至："
+loading: "載入中…"
+metadata_field: "檢索欄位"
+n_of_total: "共 %total 筆，顯示 %n 筆"
+op_and: "而且"
+op_not: "排除"
+op_or: "或者"
+random: "隨機"
+remove_condition: "刪除條件"
+reset: "重設"
+search_term: "關鍵字"
+select_filter_field: "選擇篩選欄位"
+sort_by: "排序："
+start_date: "起始年份"
+title: "題名"
+view_full_record: "查看完整紀錄"
+
+# ============================================================
+# Search page
+# ============================================================
+results_found: "找到 %n 筆結果"
+search_help_intro: "在關鍵字後加上以下寫法，可以縮小搜尋結果："
+search_op_boost: "加權：在字詞後加 <code>^</code> 和數字，可提高該字詞的權重，例如 <code>foo^10</code>。適用於多個關鍵字中有一個特別重要的情況。"
+search_op_field: "指定欄位：依序寫欄位名稱、冒號和關鍵字，例如 <code>title:foo</code>、<code>date:1911</code>、<code>subject:tree</code>。本典藏可用的欄位為 "
+search_op_field_end: "。"
+search_op_fuzzy: "模糊比對：在關鍵字後加 <code>~</code> 和數字，例如 <code>foo~1</code>。數字越大，容許的差異越多，可用於因應拼字錯誤。"
+search_op_wildcard: "萬用字元：<code>*</code> 代表任意字元，例如 <code>foo*</code>、<code>*oo</code>。適用於只用字詞的前半或後半來查找。"
+search_options: "搜尋說明"
+search_options_heading: "搜尋說明"
+search_placeholder: "輸入題名、作者、說明等"
+search_terms: "關鍵字"
+
+# ============================================================
+# Item pages
+# ============================================================
+attribution: "引用方式"
+back_to_browse: "返回列表"
+citation: "引用格式："
+click_full_screen: "點擊以全螢幕檢視"
+compare_images: "比較圖片"
+comparison_needs_two: "圖片比較需要兩個子項目（圖片）。"
+download: "下載"
+home: "首頁"
+item_info: "項目資訊"
+item_n: "項目 %n"
+item_n_of: "第 %n 件，共 %total 件"
+item_options: "項目操作"
+items: "項目"
+items_unit: "件"
+jump_to_item_info: "跳到項目資訊"
+link_to_object: "項目連結"
+next: "下一筆 &raquo;"
+next_item: "下一筆"
+pdf_not_rendering: "您的瀏覽器無法顯示此 PDF，請使用下方按鈕下載 PDF。"
+previous: "&laquo; 上一筆"
+previous_item: "上一筆"
+rights: "使用條件"
+rights_label: "使用條件："
+rights_standardized: "授權條款："
+view_on_full_map: "在大地圖上查看"
+view_on_map: "在地圖上查看"
+view_on_timeline: "在時間軸上查看"
+view_on_vimeo: "在 Vimeo 上觀看"
+view_on_youtube: "在 YouTube 上觀看"
+view_transcript: "查看逐字稿"
+
+# ============================================================
+# Data page and download windows
+# ============================================================
+all: "全部"
+collection_data: "典藏資料下載"
+dl_complete: "完整詮釋資料"
+dl_complete_desc: "所有項目的全部詮釋資料欄位，提供 CSV（可用 Excel、Google 試算表等開啟）和 JSON（常用於網路應用程式）兩種格式。"
+dl_facets: "詮釋資料分面"
+dl_facets_desc: "特定詮釋資料欄位中各個值及其出現次數的列表，有助於了解欄位的內容。"
+dl_facets_json: "分面 JSON"
+dl_geo_desc: "所有具有經緯度的項目的詮釋資料，採用 <a href=\"https://zh.wikipedia.org/wiki/GeoJSON\">GeoJSON</a> 格式，可用於從地理角度進一步探索和分析本典藏。"
+dl_geodata_json: "地理資料 JSON"
+dl_intro: "以多種便於再利用的格式下載本典藏的資料。"
+dl_locations_csv: "地點 CSV"
+dl_locations_desc: "地點詮釋資料中各個值及其出現次數，可用於進一步視覺化和分析本典藏的地名。"
+dl_locations_json: "地點 JSON"
+dl_metadata_csv: "詮釋資料 CSV"
+dl_metadata_json: "詮釋資料 JSON"
+dl_source: "網站原始碼"
+dl_source_desc: "本網站原始碼的 GitHub 儲存庫，以 <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a> 建置。"
+dl_subjects: "主題詮釋資料"
+dl_subjects_csv: "主題 CSV"
+dl_subjects_desc: "主題詮釋資料中各個值及其出現次數，可用於進一步分析本典藏的內容。"
+dl_subjects_json: "主題 JSON"
+dl_timeline_desc: "以時間為中心匯出的 JSON 資料，供 <a href=\"https://timeline.knightlab.com/\">TimelineJS</a> 使用。"
+dl_timeline_json: "TimelineJS JSON"
+download_data: "下載資料"
+link: "連結"
+timeline: "時間軸"
+
+# ============================================================
+# Map and timeline pages
+# ============================================================
+map_cluster_of: "群集："
+map_heading: "典藏項目地圖"
+map_items: "筆"
+map_search_placeholder: "搜尋地圖上的項目…"
+map_search_title: "搜尋地圖上的項目"
+year_nav: "跳到年份"
+
+# ============================================================
+# Item display template labels (badges on browse/home/item pages)
+# ============================================================
+template_labels:
+  iiif: IIIF 影像
+  image: 圖片
+  record: 僅書目
+  pdf: PDF
+  video: 影片
+  audio: 音訊
+  compound_object: 複合項目
+  multiple: 多張圖片
+  image_comparison: 圖片比較
+  panorama: 全景
+
+# ============================================================
+# DataTables interface text on the Data page
+# ============================================================
+datatables:
+  search: 在表格中搜尋：
+  lengthMenu: 每頁顯示 _MENU_ 筆
+  lengthLabels:
+    '-1': 全部
+  info: 共 _TOTAL_ 筆，顯示第 _START_ 至 _END_ 筆
+  infoEmpty: 0 筆
+  infoFiltered: （從 _MAX_ 筆中篩選）
+  zeroRecords: 沒有符合條件的項目
+  emptyTable: 沒有資料
+  loadingRecords: 載入中…
+  paginate:
+    first: 第一頁
+    last: 最後一頁
+    next: 下一頁
+    previous: 上一頁
+  aria:
+    paginate:
+      first: 第一頁
+      previous: 上一頁
+      next: 下一頁
+      last: 最後一頁
+  buttons:
+    csv: CSV
+    excel: Excel
+
+# ============================================================
+# Built-in add-ons of this template: Museum Theme, CJK Search, Static IIIF,
+# and the language switch
+# ============================================================
+language: "語言"
+search_heading: "搜尋典藏"
+search_examples: "例如："
+browse_by_era: "依時代瀏覽"
+featured_items: "精選項目"
+all_items: "全部項目"
+browse_all: "瀏覽全部"
+color_mode_toggle: "切換淺色／深色"
+view_mode: "顯示方式"
+view_grid: "格狀"
+view_list: "清單"
+iiif_manifest: "IIIF Manifest"
+open_in_mirador: "在 Mirador 中開啟"
+cjk_search_help: "搜尋會在 %s 中查找您輸入的字詞。可以使用任何語言搜尋，包括中文、日文和韓文："
+cjk_search_all_words: "所有字詞：用空格分隔多個字詞，可找到同時包含所有字詞的項目，例如 <code>map 1911</code>。"
+cjk_search_part_of_word: "字詞的一部分：中文、日文和韓文可以比對題名或說明中任意位置的文字，例如 <code>大學</code> 可以找到 <code>東京帝國大學</code>。最後一個英文字詞依開頭比對，例如 <code>photo</code> 可以找到 <code>photograph</code>。"
+cjk_search_variants: "異體字等：漢字的舊字形與新字形（<code>圖</code> / <code>図</code>）、平假名與片假名、全形與半形字元視為相同。"
+cjk_search_typos: "小的拼字錯誤：五個字母以上的英文單字允許錯一個字母。"
+
+# ============================================================
+# Labels from this site's _data/config-*.csv, for the Traditional Chinese
+# build of a multilingual site (see docs/localization.md). These match the
+# demo data: change them along with your own config CSVs.
+# ============================================================
+config_labels:
+  config-nav:
+    /: 首頁
+    /browse.html: 瀏覽
+    /subjects.html: 主題
+    /locations.html: 地點
+    /map.html: 地圖
+    /timeline.html: 時間軸
+    /data.html: 資料
+    /about.html: 關於本站
+  config-metadata:
+    title: 題名
+    title_original: 原題名
+    alternative: 其他題名
+    creator: 建立者
+    date: 建立日期
+    description: 說明
+    description_original: 原文說明
+    subject: 主題
+    location: 地點
+    latitude: 緯度
+    longitude: 經度
+    holding: 典藏單位
+    source: 來源
+    identifier: 來源識別碼
+    type: 類型
+    format: 格式
+    language: 語言
+  config-browse:
+    date: { display_name: 日期, sort_name: 建立日期 }
+    creator: { display_name: 建立者 }
+    location: { facet_name: 描繪地點 }
+    identifier: { sort_name: 識別碼, facet_name: 識別碼 }
+    description: { facet_name: 說明 }
+    subject: { facet_name: 主題 }
+  config-table:
+    title: 題名
+    date: 日期
+    description: 說明
+    subject: 主題

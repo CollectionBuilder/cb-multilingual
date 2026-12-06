@@ -1,0 +1,297 @@
+# 简体中文界面文字 (Simplified Chinese interface text)
+# Copy of en.yml with the values translated. Keys left out fall back to English.
+
+
+# ============================================================
+# Site-wide: header, navigation, footer, credits
+# ============================================================
+back_to_top: "返回顶部"
+back_to_top_hidden: "返回顶部"
+built_with: "构建工具"
+close: "关闭"
+credits_p1: "本数字典藏使用开源框架 <a href=\"https://collectionbuilder.github.io/\">CollectionBuilder</a> 构建。CollectionBuilder 由爱达荷大学图书馆的馆员按照 <a href=\"https://lib-static.github.io\">Lib-Static</a> 的理念开发，用于建设数字典藏与展览网站。"
+credits_p2: "本项目使用 <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a> 模板和静态网站生成器 <a href=\"https://jekyllrb.com/\">Jekyll</a>，以元数据为基础构建浏览典藏内容的界面。"
+featured_image: "精选图片"
+last_updated: "最后更新"
+open_navigation: "打开菜单"
+org_home_suffix: "主页"
+search: "搜索"
+search_collection_items: "搜索典藏条目"
+skip_to_content: "跳到正文"
+technical: "技术信息"
+technical_credits: "技术信息（CollectionBuilder）"
+toc_title: "目录"
+toggle_navigation: "打开菜单"
+up_arrow: "向上箭头"
+visit_banner_record: "查看背景图片的条目"
+
+# ============================================================
+# Home page
+# ============================================================
+carousel_next: "下一张"
+carousel_prev: "上一张"
+collection_as_data: "典藏数据"
+collection_as_data_desc: "以多种便于再利用的格式下载本典藏的元数据。"
+content: "内容"
+description: "说明"
+dli_facets_json: "分面 JSON"
+dli_geodata_json: "地理数据 JSON"
+dli_locations_csv: "地点 CSV"
+dli_locations_json: "地点 JSON"
+dli_metadata_csv: "元数据 CSV"
+dli_metadata_json: "元数据 JSON"
+dli_subjects_csv: "主题 CSV"
+dli_subjects_json: "主题 JSON"
+dli_timeline_json: "时间轴 JSON"
+learn_more: "了解更多 &raquo;"
+locations: "地点"
+other: "其他"
+sample_items: "条目示例"
+slide: "幻灯片"
+source_code: "源代码"
+time_span: "时间范围"
+to: "至"
+top_subjects: "主要主题"
+total_items: "条目总数"
+view_item: "查看条目"
+view_table: "查看表格"
+view_timeline: "查看时间轴"
+
+# ============================================================
+# Browse page (including the advanced search window)
+# ============================================================
+add_another_field: "添加条件"
+add_field: "添加条件"
+advanced_search: "高级搜索…"
+advanced_search_title: "高级搜索"
+advanced_short: "高级"
+advanced_short_suffix: "搜索"
+all_fields: "所有字段"
+boolean_option: "条件的组合方式"
+content_type: "内容类型"
+date_from: "%s 以后"
+date_range: "%s 至 %e"
+date_until: "%e 以前"
+end_date: "结束年份"
+enter_search_term: "输入检索词"
+filter_items: "筛选条目"
+filter_options: "筛选字段"
+filter_placeholder: "输入筛选词"
+link_to: "链接到："
+loading: "加载中…"
+metadata_field: "检索字段"
+n_of_total: "共 %total 条，显示 %n 条"
+op_and: "并且"
+op_not: "排除"
+op_or: "或者"
+random: "随机"
+remove_condition: "删除条件"
+reset: "重置"
+search_term: "检索词"
+select_filter_field: "选择筛选字段"
+sort_by: "排序："
+start_date: "起始年份"
+title: "题名"
+view_full_record: "查看完整记录"
+
+# ============================================================
+# Search page
+# ============================================================
+results_found: "找到 %n 条结果"
+search_help_intro: "在检索词后加上以下写法，可以缩小检索结果："
+search_op_boost: "加权：在词后加 <code>^</code> 和数字，可提高该词的权重，例如 <code>foo^10</code>。适用于多个检索词中有一个特别重要的情况。"
+search_op_field: "指定字段：依次写字段名、冒号和检索词，例如 <code>title:foo</code>、<code>date:1911</code>、<code>subject:tree</code>。本典藏可用的字段为 "
+search_op_field_end: "。"
+search_op_fuzzy: "模糊匹配：在检索词后加 <code>~</code> 和数字，例如 <code>foo~1</code>。数字越大，容许的差异越多，可用于应对拼写错误。"
+search_op_wildcard: "通配符：<code>*</code> 表示任意字符，例如 <code>foo*</code>、<code>*oo</code>。适用于只用词的前半或后半来查找。"
+search_options: "检索说明"
+search_options_heading: "检索说明"
+search_placeholder: "输入题名、作者、说明等"
+search_terms: "检索词"
+
+# ============================================================
+# Item pages
+# ============================================================
+attribution: "引用方式"
+back_to_browse: "返回列表"
+citation: "引用格式："
+click_full_screen: "点击全屏查看"
+compare_images: "比较图片"
+comparison_needs_two: "图片比较需要两个子条目（图片）。"
+download: "下载"
+home: "首页"
+item_info: "条目信息"
+item_n: "条目 %n"
+item_n_of: "第 %n 件，共 %total 件"
+item_options: "条目操作"
+items: "条目"
+items_unit: "件"
+jump_to_item_info: "跳到条目信息"
+link_to_object: "条目链接"
+next: "下一条 &raquo;"
+next_item: "下一条"
+pdf_not_rendering: "您的浏览器无法显示此 PDF，请使用下方按钮下载 PDF。"
+previous: "&laquo; 上一条"
+previous_item: "上一条"
+rights: "使用条件"
+rights_label: "使用条件："
+rights_standardized: "许可协议："
+view_on_full_map: "在大地图上查看"
+view_on_map: "在地图上查看"
+view_on_timeline: "在时间轴上查看"
+view_on_vimeo: "在 Vimeo 上观看"
+view_on_youtube: "在 YouTube 上观看"
+view_transcript: "查看文字稿"
+
+# ============================================================
+# Data page and download windows
+# ============================================================
+all: "全部"
+collection_data: "典藏数据下载"
+dl_complete: "完整元数据"
+dl_complete_desc: "所有条目的全部元数据字段，提供 CSV（可用 Excel、Google 表格等打开）和 JSON（常用于网络应用）两种格式。"
+dl_facets: "元数据分面"
+dl_facets_desc: "特定元数据字段中各个值及其出现次数的列表，有助于了解字段的内容。"
+dl_facets_json: "分面 JSON"
+dl_geo_desc: "所有带有经纬度的条目的元数据，采用 <a href=\"https://zh.wikipedia.org/wiki/GeoJSON\">GeoJSON</a> 格式，可用于从地理角度进一步探索和分析本典藏。"
+dl_geodata_json: "地理数据 JSON"
+dl_intro: "以多种便于再利用的格式下载本典藏的数据。"
+dl_locations_csv: "地点 CSV"
+dl_locations_desc: "地点元数据中各个值及其出现次数，可用于进一步可视化和分析本典藏的地名。"
+dl_locations_json: "地点 JSON"
+dl_metadata_csv: "元数据 CSV"
+dl_metadata_json: "元数据 JSON"
+dl_source: "网站源代码"
+dl_source_desc: "本网站源代码的 GitHub 仓库，基于 <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a> 构建。"
+dl_subjects: "主题元数据"
+dl_subjects_csv: "主题 CSV"
+dl_subjects_desc: "主题元数据中各个值及其出现次数，可用于进一步分析本典藏的内容。"
+dl_subjects_json: "主题 JSON"
+dl_timeline_desc: "以时间为中心导出的 JSON 数据，供 <a href=\"https://timeline.knightlab.com/\">TimelineJS</a> 使用。"
+dl_timeline_json: "TimelineJS JSON"
+download_data: "下载数据"
+link: "链接"
+timeline: "时间轴"
+
+# ============================================================
+# Map and timeline pages
+# ============================================================
+map_cluster_of: "聚合："
+map_heading: "典藏条目地图"
+map_items: "条"
+map_search_placeholder: "搜索地图上的条目…"
+map_search_title: "搜索地图上的条目"
+year_nav: "跳到年份"
+
+# ============================================================
+# Item display template labels (badges on browse/home/item pages)
+# ============================================================
+template_labels:
+  iiif: IIIF 图像
+  image: 图片
+  record: 仅书目
+  pdf: PDF
+  video: 视频
+  audio: 音频
+  compound_object: 复合条目
+  multiple: 多张图片
+  image_comparison: 图片比较
+  panorama: 全景
+
+# ============================================================
+# DataTables interface text on the Data page
+# ============================================================
+datatables:
+  search: 在表格中搜索：
+  lengthMenu: 每页显示 _MENU_ 条
+  lengthLabels:
+    '-1': 全部
+  info: 共 _TOTAL_ 条，显示第 _START_ 至 _END_ 条
+  infoEmpty: 0 条
+  infoFiltered: （从 _MAX_ 条中筛选）
+  zeroRecords: 没有符合条件的条目
+  emptyTable: 没有数据
+  loadingRecords: 加载中…
+  paginate:
+    first: 首页
+    last: 末页
+    next: 下一页
+    previous: 上一页
+  aria:
+    paginate:
+      first: 第一页
+      previous: 上一页
+      next: 下一页
+      last: 最后一页
+  buttons:
+    csv: CSV
+    excel: Excel
+
+# ============================================================
+# Built-in add-ons of this template: Museum Theme, CJK Search, Static IIIF,
+# and the language switch
+# ============================================================
+language: "语言"
+search_heading: "搜索典藏"
+search_examples: "例如："
+browse_by_era: "按时代浏览"
+featured_items: "精选条目"
+all_items: "全部条目"
+browse_all: "浏览全部"
+color_mode_toggle: "切换浅色／深色"
+view_mode: "显示方式"
+view_grid: "网格"
+view_list: "列表"
+iiif_manifest: "IIIF 清单"
+open_in_mirador: "在 Mirador 中打开"
+cjk_search_help: "检索会在 %s 中查找您输入的词。可以使用任何语言检索，包括中文、日文和韩文："
+cjk_search_all_words: "所有词：用空格分隔多个词，可找到同时包含所有词的条目，例如 <code>map 1911</code>。"
+cjk_search_part_of_word: "词的一部分：中文、日文和韩文可以匹配题名或说明中任意位置的文字，例如 <code>大學</code> 可以找到 <code>東京帝國大學</code>。最后一个英文词按开头匹配，例如 <code>photo</code> 可以找到 <code>photograph</code>。"
+cjk_search_variants: "异体字等：汉字的旧字形与新字形（<code>圖</code> / <code>図</code>）、平假名与片假名、全角与半角字符视为相同。"
+cjk_search_typos: "小的拼写错误：五个字母以上的英文单词允许错一个字母。"
+
+# ============================================================
+# Labels from this site's _data/config-*.csv, for the Simplified Chinese
+# build of a multilingual site (see docs/localization.md). These match the
+# demo data: change them along with your own config CSVs.
+# ============================================================
+config_labels:
+  config-nav:
+    /: 首页
+    /browse.html: 浏览
+    /subjects.html: 主题
+    /locations.html: 地点
+    /map.html: 地图
+    /timeline.html: 时间轴
+    /data.html: 数据
+    /about.html: 关于本站
+  config-metadata:
+    title: 题名
+    title_original: 原题名
+    alternative: 其他题名
+    creator: 创建者
+    date: 创建日期
+    description: 说明
+    description_original: 原文说明
+    subject: 主题
+    location: 地点
+    latitude: 纬度
+    longitude: 经度
+    holding: 收藏机构
+    source: 来源
+    identifier: 来源标识符
+    type: 类型
+    format: 格式
+    language: 语言
+  config-browse:
+    date: { display_name: 日期, sort_name: 创建日期 }
+    creator: { display_name: 创建者 }
+    location: { facet_name: 描绘地点 }
+    identifier: { sort_name: 标识符, facet_name: 标识符 }
+    description: { facet_name: 说明 }
+    subject: { facet_name: 主题 }
+  config-table:
+    title: 题名
+    date: 日期
+    description: 说明
+    subject: 主题
