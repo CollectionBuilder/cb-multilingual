@@ -24,6 +24,11 @@ fewest that cover each case below.
 `title_original`, `alternative` and `description_original`, which are indexed
 for search.
 
+`date` holds a year or an ISO date (`1895-08`, `1922`), so that the home page's
+Time Span and the timeline can read it. The date as written in the source
+catalogue (`1895年8月刊`, `[大正11(1922)]`, `[書写年不明]`) is kept in
+`date_original` and shown on the item page.
+
 ## Use it
 
 The template's demo uses this file: `_config.yml` has

@@ -272,6 +272,7 @@ config_labels:
     alternative: 其他題名
     creator: 創作者
     date: 建立日期
+    date_original: 原文年代
     description: 說明
     description_original: 原文說明
     subject: 主題
