@@ -3,9 +3,19 @@
     Museum theme: the top of every page, in place of CB-CSV's two lines
     {% include collection-banner.html %} and {% include collection-nav.html %} in "_layouts/default.html".
 
-    The menu bar ("_includes/museum-nav.html") comes first, then the title banner.
-    The banner is CB-CSV's own "_includes/collection-banner.html", unchanged.
+    The menu bar ("_includes/museum-nav.html") comes first. It already shows the site name,
+    and the footer shows the organization logo, so by default CB-CSV's plain title banner
+    (title, tagline, logo) is not drawn. To draw it on every page, set
+    "title-banner: true" in "_data/theme.yml".
+    The featured image banner is always drawn where a page asks for it: "banner-featured-image"
+    in the front matter (for example the home page with layout home-museum), or the
+    "home-infographic" layout. The condition is the one collection-banner.html uses to choose it.
+    Both banners are CB-CSV's own "_includes/collection-banner.html", unchanged.
 
 {%- endcomment -%}
 {% include museum-nav.html %}
+{% if site.data.theme.title-banner == true %}
 {% include collection-banner.html %}
+{% elsif page.banner-featured-image != false and page.banner-featured-image or page.layout == "home-infographic" %}
+{% include collection-banner.html %}
+{% endif %}
