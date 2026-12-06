@@ -63,7 +63,7 @@
 2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)**（[`static_iiif`](https://github.com/nakamura196/static_iiif) gem の写しを `_plugins/static_iiif/` に同梱）
    - メタデータ CSV からビルド時に IIIF Presentation 3 マニフェスト（`/iiif/3/<objectid>/manifest.json`）を生成し、`display_template: iiif` で Universal Viewer と Mirador ボタンを表示します。デモの `demo_001`（画像 1 枚）と `demo_018`（画像 2 枚）がこの表示です。ほかの表示を試すには CSV の `display_template` を書き換えます。
 3. **[museum-theme_cb-add-on](https://github.com/nakamura196/museum-theme_cb-add-on)**
-   - `_data/theme.yml` の `theme-style`（`modern` か `museum`。ここでの既定は `museum`）と `color-mode-toggle: true`、一覧・検索のグリッド／リスト切替、任意のトップページ用レイアウト `home-museum` を備えています。
+   - 白と紺の見た目（サイト名・メニュー・検索欄が 1 行）、`color-mode-toggle: true` による明暗の切り替え、一覧・検索のグリッド／リスト切替、任意のトップページ用レイアウト `home-museum` を備えています。
 4. **つまずきを防ぐ初期設定**
    - `.gitignore` から `objects/` を除外済み（手元の画像や IIIF タイルがそのまま `git add` できます）。
    - `_config.yml` に `sass: silence_deprecations: [if-function]` を設定済み（Sass の警告でビルドログが埋まりません）。

@@ -1,7 +1,9 @@
 /*
-    Museum theme for CollectionBuilder
-    ----------------------------------
-    Quiet palette, serif headings, generous whitespace, large images.
+    Museum theme for CollectionBuilder: base styles
+    ----------------------------------------------
+    The components, spacing and the --museum-* variables. _modern.scss is
+    loaded after this file and sets the theme's look (palette, headings,
+    header) on top of it; load both.
     Language-neutral: fonts are picked by the page language (<html lang> in
     _layouts/default.html), so the same theme serves English, Japanese,
     Chinese and Korean collections. Needs a few lines in CollectionBuilder's
