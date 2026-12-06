@@ -24,7 +24,7 @@ The demo is built in English (at the root) and Japanese (at `/ja/`). See [docs/l
 2. **Add your collection data**
    - Put your metadata CSV in `_data/` and set `metadata:` in `_config.yml`.
    - Put local images (if any) in `objects/` (`objects/small/`, `objects/thumbs/`) and set `featured-image:` in `_data/theme.yml`.
-- The demo uses the CJK test collection that comes with the template (30 items from the University of Tokyo, with English titles and the original-script titles); see [docs/cjk_test_collection.md](docs/cjk_test_collection.md) for the searches to try. To use the CollectionBuilder-CSV demo (University of Idaho) instead, set `metadata: demo-compoundobjects-metadata` in `_config.yml` and `featured-image: demo_033` in `_data/theme.yml`.
+- The demo (`_data/demo-multilingual-metadata.csv`) has the CollectionBuilder-CSV demo items (University of Idaho, every item layout) and 11 CJK items from the University of Tokyo, with English titles and the original-script titles; see [docs/cjk_test_collection.md](docs/cjk_test_collection.md) for what each CJK item tests and the searches to try. To use only the CollectionBuilder-CSV demo, set `metadata: demo-compoundobjects-metadata` in `_config.yml` and `featured-image: demo_033` in `_data/theme.yml`.
 
 3. **Preview locally or publish on GitHub Pages**
    - **Local preview** (requires Ruby 3.1+):
