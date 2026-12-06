@@ -22,7 +22,7 @@ skip_to_content: "跳到主要內容"
 technical: "技術資訊"
 technical_credits: "技術資訊（CollectionBuilder）"
 toc_title: "目次"
-toggle_navigation: "開啟選單"
+toggle_navigation: "展開/收合選單"
 up_arrow: "向上箭頭"
 visit_banner_record: "查看背景圖片的項目"
 
@@ -70,9 +70,9 @@ advanced_short_suffix: "搜尋"
 all_fields: "所有欄位"
 boolean_option: "條件的組合方式"
 content_type: "內容類型"
-date_from: "%s 以後"
+date_from: "從 %s 起"
 date_range: "%s 至 %e"
-date_until: "%e 以前"
+date_until: "截至 %e"
 end_date: "結束年份"
 enter_search_term: "輸入關鍵字"
 filter_items: "篩選項目"
@@ -99,7 +99,7 @@ view_full_record: "查看完整紀錄"
 # Search page
 # ============================================================
 results_found: "找到 %n 筆結果"
-search_help_intro: "在關鍵字後加上以下寫法，可以縮小搜尋結果："
+search_help_intro: "在搜尋框中使用以下寫法，可以精確搜尋結果："
 search_op_boost: "加權：在字詞後加 <code>^</code> 和數字，可提高該字詞的權重，例如 <code>foo^10</code>。適用於多個關鍵字中有一個特別重要的情況。"
 search_op_field: "指定欄位：依序寫欄位名稱、冒號和關鍵字，例如 <code>title:foo</code>、<code>date:1911</code>、<code>subject:tree</code>。本典藏可用的欄位為 "
 search_op_field_end: "。"
@@ -136,7 +136,7 @@ previous: "&laquo; 上一筆"
 previous_item: "上一筆"
 rights: "使用條件"
 rights_label: "使用條件："
-rights_standardized: "授權條款："
+rights_standardized: "標準化權利聲明："
 view_on_full_map: "在大地圖上查看"
 view_on_map: "在地圖上查看"
 view_on_timeline: "在時間軸上查看"
@@ -163,7 +163,7 @@ dl_locations_json: "地點 JSON"
 dl_metadata_csv: "詮釋資料 CSV"
 dl_metadata_json: "詮釋資料 JSON"
 dl_source: "網站原始碼"
-dl_source_desc: "本網站原始碼的 GitHub 儲存庫，以 <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a> 建置。"
+dl_source_desc: "本網站原始碼的 GitHub 儲存庫。本網站以 <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a> 建置。"
 dl_subjects: "主題詮釋資料"
 dl_subjects_csv: "主題 CSV"
 dl_subjects_desc: "主題詮釋資料中各個值及其出現次數，可用於進一步分析本典藏的內容。"
@@ -249,7 +249,7 @@ cjk_search_help: "搜尋會在 %s 中查找您輸入的字詞。可以使用任�
 cjk_search_all_words: "所有字詞：用空格分隔多個字詞，可找到同時包含所有字詞的項目，例如 <code>map 1911</code>。"
 cjk_search_part_of_word: "字詞的一部分：中文、日文和韓文可以比對題名或說明中任意位置的文字，例如 <code>大學</code> 可以找到 <code>東京帝國大學</code>。最後一個英文字詞依開頭比對，例如 <code>photo</code> 可以找到 <code>photograph</code>。"
 cjk_search_variants: "異體字等：漢字的舊字形與新字形（<code>圖</code> / <code>図</code>）、平假名與片假名、全形與半形字元視為相同。"
-cjk_search_typos: "小的拼字錯誤：五個字母以上的英文單字允許錯一個字母。"
+cjk_search_typos: "輕微拼字錯誤：五個字母以上的英文單字允許錯一個字母。"
 
 # ============================================================
 # Labels from this site's _data/config-*.csv, for the Traditional Chinese
@@ -270,7 +270,7 @@ config_labels:
     title: 題名
     title_original: 原題名
     alternative: 其他題名
-    creator: 建立者
+    creator: 創作者
     date: 建立日期
     description: 說明
     description_original: 原文說明
@@ -286,7 +286,7 @@ config_labels:
     language: 語言
   config-browse:
     date: { display_name: 日期, sort_name: 建立日期 }
-    creator: { display_name: 建立者 }
+    creator: { display_name: 創作者 }
     location: { facet_name: 描繪地點 }
     identifier: { sort_name: 識別碼, facet_name: 識別碼 }
     description: { facet_name: 說明 }

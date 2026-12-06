@@ -21,7 +21,7 @@ skip_to_content: "본문으로 건너뛰기"
 technical: "기술 정보"
 technical_credits: "기술 정보 (CollectionBuilder)"
 toc_title: "목차"
-toggle_navigation: "메뉴 열기"
+toggle_navigation: "메뉴 열기/닫기"
 up_arrow: "위쪽 화살표"
 visit_banner_record: "배경 이미지의 자료 보기"
 
@@ -74,9 +74,9 @@ date_range: "%s~%e"
 date_until: "%e 이전"
 end_date: "종료 연도"
 enter_search_term: "검색어 입력"
-filter_items: "자료 거르기"
-filter_options: "거를 항목"
-filter_placeholder: "거를 단어 입력"
+filter_items: "자료 필터"
+filter_options: "필터 항목"
+filter_placeholder: "필터할 단어 입력"
 link_to: "링크:"
 loading: "불러오는 중…"
 metadata_field: "검색할 항목"
@@ -88,17 +88,17 @@ random: "무작위"
 remove_condition: "조건 삭제"
 reset: "초기화"
 search_term: "검색어"
-select_filter_field: "거를 항목 선택"
+select_filter_field: "필터할 항목 선택"
 sort_by: "정렬:"
 start_date: "시작 연도"
 title: "제목"
-view_full_record: "전체 기록 보기"
+view_full_record: "자세히 보기"
 
 # ============================================================
 # Search page
 # ============================================================
 results_found: "%n건을 찾았습니다"
-search_help_intro: "검색어 뒤에 다음 표기를 덧붙이면 결과를 좁힐 수 있습니다."
+search_help_intro: "검색창에서 다음 표기를 쓰면 결과를 좁힐 수 있습니다."
 search_op_boost: "가중치: 단어 뒤에 <code>^</code>와 숫자를 붙이면 그 단어를 더 중시합니다. 예: <code>foo^10</code>. 여러 단어 중 특히 중요한 단어가 있을 때 씁니다."
 search_op_field: "항목 지정: 항목 이름, 콜론, 검색어 순으로 씁니다. 예: <code>title:foo</code>, <code>date:1911</code>, <code>subject:tree</code>. 이 컬렉션에서 쓸 수 있는 항목은 "
 search_op_field_end: "입니다."
@@ -135,7 +135,7 @@ previous: "&laquo; 이전 자료"
 previous_item: "이전 자료"
 rights: "이용 조건"
 rights_label: "이용 조건:"
-rights_standardized: "라이선스:"
+rights_standardized: "표준 권리 표기:"
 view_on_full_map: "큰 지도에서 보기"
 view_on_map: "지도에서 보기"
 view_on_timeline: "연표에서 보기"
@@ -208,7 +208,7 @@ datatables:
     '-1': 전체
   info: 전체 _TOTAL_건 중 _START_~_END_건
   infoEmpty: 0건
-  infoFiltered: (전체 _MAX_건에서 거름)
+  infoFiltered: (전체 _MAX_건 중 필터링)
   zeroRecords: 해당하는 자료가 없습니다
   emptyTable: 데이터가 없습니다
   loadingRecords: 불러오는 중…
@@ -248,7 +248,7 @@ cjk_search_help: "%s 어디에서든 입력한 단어를 찾습니다. 한국어
 cjk_search_all_words: "모든 단어: 단어를 공백으로 구분하면 그 단어를 모두 포함한 자료를 찾습니다. 예: <code>map 1911</code>."
 cjk_search_part_of_word: "단어의 일부: 한국어, 중국어, 일본어는 제목이나 설명 중간에 있는 단어와도 일치합니다. 예: <code>大學</code>으로 <code>東京帝國大學</code>을 찾습니다. 영어의 마지막 단어는 앞부분이 일치하면 찾습니다. 예: <code>photo</code>로 <code>photograph</code>를 찾습니다."
 cjk_search_variants: "이체자 등: 한자의 옛 자형과 새 자형(<code>圖</code> / <code>図</code>), 히라가나와 가타카나, 전각과 반각 문자를 같은 것으로 취급합니다."
-cjk_search_typos: "작은 오타: 다섯 글자 이상의 영어 단어는 한 글자의 차이를 허용합니다."
+cjk_search_typos: "사소한 오타: 다섯 글자 이상의 영어 단어는 한 글자의 차이를 허용합니다."
 
 # ============================================================
 # Labels from this site's _data/config-*.csv, for the Korean build of a
