@@ -55,14 +55,14 @@ The demo is built in English (at the root) and Japanese (at `/ja/`). See [docs/l
 
 This template starts from upstream [CollectionBuilder/collectionbuilder-csv](https://github.com/CollectionBuilder/collectionbuilder-csv) and applies three cb-add-ons plus four setup improvements via [`build-template.zsh`](https://github.com/nakamura196/cb-ja-demo/blob/main/scripts/build-template.zsh):
 
-1. **[cjk-search_cb-add-on](https://github.com/nakamura196/cjk-search_cb-add-on)** (a copy of the [`cjk_index`](https://rubygems.org/gems/cjk_index) gem's Jekyll plugin, in `_plugins/cjk_index/`)
+1. **[cjk-search_cb-add-on](https://github.com/CollectionBuilder/cjk-search_cb-add-on)** (a copy of the [`cjk_index`](https://rubygems.org/gems/cjk_index) gem's Jekyll plugin, in `_plugins/cjk_index/`)
    - Overlapping 2-character (bigram) search index for Chinese, Japanese, and Korean text, built at Jekyll build time from `_data/config-search.csv`.
    - Matches old/new kanji (`圖` / `図`), hiragana/katakana, and Traditional/Simplified Chinese (`圖說` / `图说`) with `variants: [ja, zh-safe]` in `_config.yml`. `zh-safe` keeps Japanese pairs such as `後` / `后` apart; use `zh` for Chinese sites.
    - `pages/search.md` (`layout: search-cjk`) and `pages/browse.md` (`layout: browse-cjk`) are wired up.
-2. **[static-iiif_cb-add-on](https://github.com/nakamura196/static-iiif_cb-add-on)** (a copy of the [`static_iiif`](https://github.com/nakamura196/static_iiif) gem, in `_plugins/static_iiif/`)
+2. **[static-iiif_cb-add-on](https://github.com/CollectionBuilder/static-iiif_cb-add-on)** (a copy of the [`static_iiif`](https://github.com/nakamura196/static_iiif) gem, in `_plugins/static_iiif/`)
    - Generates IIIF Presentation 3 manifests (`/iiif/3/<objectid>/manifest.json`) at build time from your metadata CSV for single-image and compound items in `objects/`.
    - Includes the `iiif` item layout (`display_template: iiif`) with Universal Viewer and a Mirador button, plus `bundle exec rake generate_iiif` for static IIIF Image API level 0 tiles. In the demo, `local_chokanzu` (one image) and `local_gunpo09` (nine images) use this layout with manifests made at build time; the other `iiif` items read their manifests from an external IIIF server. Change `display_template` in the CSV to try others.
-3. **[museum-theme_cb-add-on](https://github.com/nakamura196/museum-theme_cb-add-on)**
+3. **[museum-theme_cb-add-on](https://github.com/CollectionBuilder/museum-theme_cb-add-on)**
    - A modern look (white and navy, the site name, menu and search on one row), with a light/dark mode toggle (`color-mode-toggle: true`), a Browse/Search grid/list view toggle, and an optional `home-museum` home page layout.
 4. **Pre-configured CB-CSV conveniences**
    - `.gitignore` no longer ignores `objects/`, so your local images and generated IIIF tiles can be committed directly.
@@ -86,7 +86,7 @@ The language switch in the menu is this template's own `_includes/museum-nav-ext
 
 ## Rebuilding from Upstream CB-CSV
 
-This repository starts from [cb-cjk-template](https://github.com/nakamura196/cb-cjk-template), which is generated from upstream `CollectionBuilder/collectionbuilder-csv` by [`scripts/build-template.zsh`](https://github.com/nakamura196/cb-ja-demo/blob/main/scripts/build-template.zsh) in `cb-ja-demo`. The interface text is then moved into `_data/locale/` by `_tools/i18n_apply.py`, which can be run again after merging a newer upstream version (it skips text already replaced).
+This repository started as cb-cjk-template (later renamed to cb-multilingual), which was generated from upstream `CollectionBuilder/collectionbuilder-csv` by [`scripts/build-template.zsh`](https://github.com/nakamura196/cb-ja-demo/blob/main/scripts/build-template.zsh) in `cb-ja-demo`. The interface text is then moved into `_data/locale/` by `_tools/i18n_apply.py`, which can be run again after merging a newer upstream version (it skips text already replaced).
 
 ## License
 

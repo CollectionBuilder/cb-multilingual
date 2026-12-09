@@ -8,11 +8,11 @@
 # URL VARIABLES
 #
 # site domain, full URL to the production location of your collection
-url: https://nakamura196.github.io
+url: https://collectionbuilder.github.io
 # path to location on the domain if necessary e.g. /digital/hjccc
 baseurl: /cb-multilingual
 # location of code, the full url to your github repository
-source-code: https://github.com/nakamura196/cb-multilingual
+source-code: https://github.com/CollectionBuilder/cb-multilingual
 
 ##########
 # SITE SETTINGS
