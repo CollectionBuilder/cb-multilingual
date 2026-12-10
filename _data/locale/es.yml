@@ -1,89 +1,254 @@
-# es interface text, migrated from CB-Translate
-# (https://github.com/CollectionBuilder/cb-translate) by _tools/migrate_cb_translate.py.
+# es interface text. The first part was migrated from CB-Translate
+# (https://github.com/CollectionBuilder/cb-translate) by _tools/migrate_cb_translate.py;
+# the rest was added in December 2026 and awaits review by a native speaker.
 # Keys not listed here fall back to English; see en.yml for the full list.
 
-
+# ============================================================
 # Site-wide: header, navigation, footer, credits
-back_to_top: "Volver al Principio"
-back_to_top_hidden: "Volver al Principio"
+# ============================================================
+back_to_top: "Volver arriba"
+back_to_top_hidden: "Volver arriba"
 built_with: "construido con"
 close: "Cerrar"
+credits_p1: "Esta colección digital fue creada con <a href=\"https://collectionbuilder.github.io/\">CollectionBuilder</a>, un marco de código abierto para crear sitios web de colecciones digitales y exposiciones, desarrollado por bibliotecarios de la Biblioteca de la Universidad de Idaho siguiendo la metodología <a href=\"https://lib-static.github.io\">Lib-Static</a>."
+credits_p2: "El proyecto utiliza la plantilla <a href=\"https://github.com/CollectionBuilder/collectionbuilder-csv\">CollectionBuilder-CSV</a> y el generador de sitios estáticos <a href=\"https://jekyllrb.com/\">Jekyll</a> para crear una interfaz atractiva, basada en metadatos, para explorar el contenido de la colección."
 featured_image: "Imagen Destacada"
 last_updated: "Última Actualización"
+open_navigation: "Abrir la navegación"
+org_home_suffix: " (página de inicio)"
 search: "Buscar"
+search_collection_items: "Buscar elementos de la colección"
 skip_to_content: "Saltar al contenido principal"
+technical: "Técnico"
 technical_credits: "Créditos Técnicos - CollectionBuilder"
 toc_title: "Contenidos"
+toggle_navigation: "Mostrar u ocultar la navegación"
+up_arrow: "Flecha hacia arriba"
+visit_banner_record: "Ver el registro de la imagen de fondo"
 
+# ============================================================
 # Home page
+# ============================================================
 carousel_next: "Siguiente"
 carousel_prev: "Anterior"
+collection_as_data: "Colección como datos"
+collection_as_data_desc: "Descargue los metadatos de esta colección en una variedad de formatos reutilizables."
+content: "Contenido"
 description: "Descripción"
-learn_more: "Aprende más &raquo;"
+dli_facets_json: "JSON de facetas"
+dli_geodata_json: "JSON de datos geográficos"
+dli_locations_csv: "CSV de ubicaciones"
+dli_locations_json: "JSON de ubicaciones"
+dli_metadata_csv: "CSV de metadatos"
+dli_metadata_json: "JSON de metadatos"
+dli_subjects_csv: "CSV de temas"
+dli_subjects_json: "JSON de temas"
+dli_timeline_json: "JSON de línea de tiempo"
+learn_more: "Más información &raquo;"
 locations: "Ubicaciones"
+other: "OTROS"
 sample_items: "Elementos de Muestra"
+slide: "Diapositiva"
 source_code: "Código Fuente"
 time_span: "Período de Tiempo"
+to: "a"
 top_subjects: "Temas Principales"
+total_items: "TOTAL DE ELEMENTOS"
 view_item: "Ver Elemento"
 view_table: "Ver tabla"
 view_timeline: "Ver Línea de Tiempo"
 
+# ============================================================
 # Browse page (including the advanced search window)
+# ============================================================
+add_another_field: "Agregar otro campo"
+add_field: "Agregar campo"
+advanced_search: "Búsqueda avanzada..."
+advanced_search_title: "Búsqueda avanzada"
+advanced_short: "Búsqueda"
+advanced_short_suffix: " avanzada"
+all_fields: "Todos los campos"
+boolean_option: "Operador booleano"
+content_type: "Tipo de contenido"
+date_from: "desde %s"
+date_range: "%s a %e"
+date_until: "hasta %e"
+end_date: "Fecha final"
+enter_search_term: "Ingrese un término de búsqueda"
 filter_items: "Filtrar elementos"
-filter_placeholder: "Filtrar"
-loading: "Cargando"
+filter_options: "Opciones de filtro"
+filter_placeholder: "Filtrar..."
+link_to: "enlace a"
+loading: "Cargando..."
+metadata_field: "Campo de metadatos"
+n_of_total: "%n de %total elementos"
+op_and: "Y"
+op_not: "NO"
+op_or: "O"
 random: "Aleatorio"
+remove_condition: "Quitar condición"
 reset: "Restablecer"
+search_term: "Término de búsqueda"
+select_filter_field: "seleccione un campo de búsqueda para filtrar"
 sort_by: "Ordenar por"
+start_date: "Fecha inicial"
 title: "Título"
 view_full_record: "Ver Registro Completo"
 
+# ============================================================
 # Search page
+# ============================================================
+results_found: "%n resultados encontrados"
 search_help_intro: "Estas opciones avanzadas se pueden agregar a su consulta en el cuadro de búsqueda para refinar sus resultados:"
-search_op_boost: "Término de impulso: agregue <code>^</code> más un número para aumentar la relevancia de un término en su consulta, por ejemplo <code>foo^10</code>. Esto puede ayudar a reducir el desorden de resultados no relacionados si uno de sus términos es el más importante."
+search_op_boost: "Priorizar término: agregue <code>^</code> más un número para aumentar la relevancia de un término en su consulta, por ejemplo <code>foo^10</code>. Esto puede ayudar a reducir el exceso de resultados no relacionados si uno de sus términos es el más importante."
+search_op_field: "Buscar en un campo específico: use el nombre del campo, dos puntos y luego su consulta, por ejemplo <code>title:foo</code>, <code>date:1911</code>, <code>subject:tree</code>. En esta colección puede usar "
+search_op_field_end: "."
 search_op_fuzzy: "Coincidencia difusa: agregue <code>~</code> más un número al final de su consulta para especificar un mayor nivel de imprecisión en la búsqueda, por ejemplo <code>foo~1</code>. Esto puede ayudar con los errores de ortografía."
-search_op_wildcard: "Comodines: agregue <code>*</code> para hacer coincidir cualquier carácter(es), por ejemplo <code>foo*</code>, <code>*oo</code>. Esto es útil para usar una raíz para encontrar palabras con todos los finales relacionados."
+search_op_wildcard: "Comodines: agregue <code>*</code> para hacer coincidir uno o más caracteres, por ejemplo <code>foo*</code>, <code>*oo</code>. Esto es útil para usar una raíz para encontrar palabras con todas las terminaciones relacionadas."
 search_options: "Opciones de Búsqueda"
 search_options_heading: "Opciones de Búsqueda"
 search_placeholder: "Ingrese su término de búsqueda..."
+search_terms: "Términos de búsqueda"
 
+# ============================================================
 # Item pages
-back_to_browse: "Volver a Navegar"
+# ============================================================
+attribution: "Atribución"
+back_to_browse: "Volver a explorar"
+citation: "Cita:"
 click_full_screen: "Haga clic para ver a pantalla completa"
+compare_images: "Comparar imágenes"
+comparison_needs_two: "Los elementos de comparación de imágenes requieren dos elementos de imagen secundarios."
+download: "Descargar"
 home: "Inicio"
+item_info: "Información del elemento"
+item_n: "Elemento %n"
+item_n_of: "Elemento %n de %total"
+item_options: "Opciones del elemento"
 items: "Elementos"
 items_unit: "Elementos"
+jump_to_item_info: "Ir a la información del elemento"
 link_to_object: "Enlace al Objeto"
-next: "Siguiente"
+next: "Siguiente &raquo;"
 next_item: "Siguiente Elemento"
-pdf_not_rendering: "El PDF no se está renderizando en su navegador, por favor use el botón de abajo para descargar el PDF."
-previous: "Anterior"
+pdf_not_rendering: "El PDF no se muestra en su navegador; por favor, use el botón de abajo para descargarlo."
+previous: "&laquo; Anterior"
 previous_item: "Elemento Anterior"
 rights: "Derechos"
-rights_label: "Derechos"
-rights_standardized: "Derechos Estandarizados"
+rights_label: "Derechos:"
+rights_standardized: "Derechos estandarizados:"
+view_on_full_map: "Ver en el mapa completo"
 view_on_map: "Ver en el Mapa"
 view_on_timeline: "Ver en la Línea de Tiempo"
 view_on_vimeo: "Ver en Vimeo"
 view_on_youtube: "Ver en YouTube"
 view_transcript: "Ver Transcripción"
 
+# ============================================================
 # Data page and download windows
+# ============================================================
+all: "Todos"
 collection_data: "Datos de la Colección"
 dl_complete: "Metadatos Completos"
 dl_complete_desc: "Todos los campos de metadatos para todos los elementos de la colección, disponibles como una hoja de cálculo CSV (utilizable en Excel, Google Sheets y programas similares) o un archivo JSON (a menudo utilizado con aplicaciones web)."
 dl_facets: "Facetas de Metadatos"
 dl_facets_desc: "Lista de valores únicos y su recuento para campos de metadatos específicos, útil para comprender el contenido de los campos."
+dl_facets_json: "JSON de facetas"
+dl_geo_desc: "Metadatos de todos los elementos de la colección que tienen coordenadas geográficas, en formato <a href=\"https://en.wikipedia.org/wiki/GeoJSON\">GeoJSON</a>, útiles para seguir explorando y analizando esta colección desde una perspectiva geográfica."
+dl_geodata_json: "JSON de datos geográficos"
 dl_intro: "Descargue los datos de esta colección en una variedad de formatos reutilizables."
+dl_locations_csv: "CSV de ubicaciones"
 dl_locations_desc: "Valores únicos y recuentos de metadatos de ubicación, útiles para la visualización y el análisis adicionales de los nombres de lugares de esta colección."
+dl_locations_json: "JSON de ubicaciones"
+dl_metadata_csv: "CSV de metadatos"
+dl_metadata_json: "JSON de metadatos"
+dl_source: "Código fuente del sitio web"
 dl_source_desc: "Repositorio de GitHub que contiene el código fuente de este proyecto construido con <a href='https://github.com/CollectionBuilder/collectionbuilder-csv' target='_blank' rel='noopener'>CollectionBuilder-CSV</a>."
 dl_subjects: "Metadatos de Temas"
+dl_subjects_csv: "CSV de temas"
 dl_subjects_desc: "Valores únicos y recuentos de metadatos de temas, útiles para analizar más a fondo el contenido de esta colección."
+dl_subjects_json: "JSON de temas"
 dl_timeline_desc: "Una exportación de datos JSON centrada en el tiempo diseñada para su uso con <a href='https://timeline.knightlab.com/' target='_blank' rel='noopener'>TimelineJS</a>."
+dl_timeline_json: "JSON de TimelineJS"
 download_data: "Descargar Datos"
 link: "Enlace"
 timeline: "Línea de Tiempo"
 
+# ============================================================
 # Map and timeline pages
-map_items: "Elementos"
+# ============================================================
+map_cluster_of: "grupo de"
+map_heading: "Mapa de los elementos de la colección"
+map_items: "elementos"
+map_search_placeholder: "Buscar elementos en el mapa..."
+map_search_title: "Buscar elementos en el mapa"
+year_nav: "Año"
+
+# ============================================================
+# Optional: labels for item display templates (badges on browse/home/item pages)
+# ============================================================
+
+template_labels:
+  iiif: "Imagen IIIF"
+  image: "Imagen"
+  record: "Solo registro"
+  pdf: "PDF"
+  video: "Video"
+  audio: "Audio"
+  compound_object: "Objeto compuesto"
+  multiple: "Varias imágenes"
+  image_comparison: "Comparación de imágenes"
+  panorama: "Panorama"
+
+# ============================================================
+# Optional: DataTables interface text on the Data page
+# ============================================================
+
+datatables:
+  search: "Buscar en la tabla:"
+  lengthMenu: "Mostrar _MENU_ elementos"
+  lengthLabels:
+    '-1': "Todos"
+  info: "Elementos _START_ a _END_ de _TOTAL_"
+  infoEmpty: "0 elementos"
+  infoFiltered: "(filtrado de _MAX_ elementos)"
+  zeroRecords: "No se encontraron elementos"
+  emptyTable: "No hay datos disponibles"
+  loadingRecords: "Cargando..."
+  paginate:
+    first: "Primero"
+    last: "Último"
+    next: "Siguiente"
+    previous: "Anterior"
+  aria:
+    paginate:
+      first: "Primera página"
+      previous: "Página anterior"
+      next: "Página siguiente"
+      last: "Última página"
+  buttons:
+    csv: "CSV"
+    excel: "Excel"
+
+# ============================================================
+# Built-in add-ons of this template: Museum Theme, CJK Search, Static IIIF,
+# and the language switch
+# ============================================================
+language: "Idioma"
+search_heading: "Buscar en la colección"
+search_examples: "Pruebe:"
+browse_by_era: "Explorar por período"
+featured_items: "Elementos seleccionados"
+all_items: "Todos los elementos"
+browse_all: "Explorar todo"
+color_mode_toggle: "Cambiar entre modo claro y oscuro"
+view_mode: "Modo de vista"
+view_grid: "Cuadrícula"
+view_list: "Lista"
+iiif_manifest: "Manifiesto IIIF"
+open_in_mirador: "Abrir en Mirador"
+cjk_search_help: "La búsqueda encuentra las palabras que escriba en cualquier parte de %s, en cualquier idioma, incluidos el chino, el japonés y el coreano:"
+cjk_search_all_words: "Todas las palabras: separe las palabras con espacios para encontrar los elementos que contengan todas ellas, por ejemplo <code>map 1911</code>."
+cjk_search_part_of_word: "Parte de una palabra: el texto en chino, japonés y coreano coincide en cualquier posición dentro de un título o una descripción, por ejemplo <code>大學</code> encuentra <code>東京帝國大學</code>. La última palabra en inglés coincide como comienzo de palabra, por ejemplo <code>photo</code> encuentra <code>photograph</code>."
+cjk_search_variants: "Formas variantes: las formas antiguas y nuevas de los kanji (<code>圖</code> / <code>図</code>), el hiragana y el katakana, y las letras de ancho completo y de ancho medio se tratan como iguales."
+cjk_search_typos: "Errores tipográficos leves: las palabras en inglés de cinco o más letras admiten una letra incorrecta."
