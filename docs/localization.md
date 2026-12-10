@@ -107,11 +107,11 @@ config labels), `rakelib/multilingual.rake` (the builds), `_includes/lang-switch
 - `zh-Hans.yml`, `zh-Hant.yml`, `ko.yml`: all keys, including `config_labels` for
   the demo data. `zh-Hant.yml` follows usage in Taiwan (詮釋資料 for metadata).
   Corrections from native speakers are welcome.
-- `es.yml`, `de.yml`: moved from [CB-Translate](https://github.com/CollectionBuilder/cb-translate)
-  with `_tools/migrate_cb_translate.py`. Text added to CollectionBuilder-CSV after
-  CB-Translate's last update has no Spanish or German yet and shows in English
-  (100 of the 171 keys in `en.yml` as of December 2026).
-  The keys that are missing are the ones not present in the file compared with `en.yml`.
+- `es.yml`, `de.yml`: all keys of `en.yml`, plus `template_labels` and `datatables`.
+  The first part was moved from [CB-Translate](https://github.com/CollectionBuilder/cb-translate)
+  with `_tools/migrate_cb_translate.py`; the rest was added in December 2026 and has
+  not yet been reviewed by a native speaker. Corrections are welcome.
+  `config_labels` (the demo's navigation and field names) is not translated yet.
 
 ## For template editors
 
