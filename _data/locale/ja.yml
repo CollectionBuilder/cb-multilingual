@@ -291,6 +291,7 @@ config_labels:
     identifier: { sort_name: 識別子, facet_name: 識別子 }
     description: { facet_name: 解説 }
     subject: { facet_name: 主題 }
+    title_original: { facet_name: 原題 }
   config-table:
     title: 題名
     date: 日付
